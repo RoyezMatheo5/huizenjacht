@@ -5,33 +5,33 @@
    "immoweb": {
     "ok": true,
     "count": 107,
-    "lastOk": "2026-12-06T14:31:28.648Z",
+    "lastOk": "2026-12-06T22:24:51.543Z",
     "failStreak": 0,
     "error": null
    },
    "immovlan": {
     "ok": true,
     "count": 23,
-    "lastOk": "2026-12-06T14:31:28.648Z",
+    "lastOk": "2026-12-06T22:24:51.543Z",
     "failStreak": 0,
     "error": null
    },
    "kantoren": {
     "ok": true,
     "count": 42,
-    "lastOk": "2026-12-06T14:31:28.648Z",
+    "lastOk": "2026-12-06T22:24:51.543Z",
     "failStreak": 0,
     "error": null
    },
    "residentie": {
-    "ok": true,
+    "ok": false,
     "count": 37,
     "lastOk": "2026-12-06T14:31:28.648Z",
-    "failStreak": 0,
-    "error": null
+    "failStreak": 1,
+    "error": "Command failed: curl -sL --compressed --max-time 30 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 -H accept-language: nl-BE,nl;q=0.9 -w \n__STATUS__%{http_code} https://www.residentievastgoed.be/te-koop?sorts=Dwelling&cities=Jabbeke&cities=Snellegem&cities=Varsenare&cities=Stalhille&cities=Zerkegem&cities=Oudenburg&cities=Ettelgem&cities=Roksem&cities=Westkerke&cities=Zedelgem&cities=Loppem&cities=Veldegem&cities=Aartrijke&cities=Sint-Andries&cities=Sint-Michiels\n"
    }
   },
-  "lastRun": "2026-12-06T14:31:28.648Z",
+  "lastRun": "2026-12-06T22:24:51.543Z",
   "criteria": {
    "maxPrice": 350000,
    "minBedrooms": 2,
@@ -53,7 +53,7 @@
   {
    "id": "immoweb-22043952",
    "firstSeen": "2026-12-04T23:21:02.472Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -85,7 +85,7 @@
      "publicSale": false,
      "description": "Lichtrijke gezinswoning (4/5 slpks) met ruime garage, tui...",
      "firstSeen": "2026-12-04T23:21:02.472Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:3b7117c5-4526490": {
@@ -111,7 +111,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-12-04T23:21:02.472Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -139,7 +139,7 @@
   {
    "id": "immoweb-22039989",
    "firstSeen": "2026-12-04T06:52:04.124Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -171,7 +171,7 @@
      "publicSale": false,
      "description": "Volledig vernieuwde, alleenstaande WONING en ruime OPSLAG...",
      "firstSeen": "2026-12-04T06:52:04.124Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX56423": {
@@ -197,7 +197,7 @@
      "publicSale": false,
      "description": "Bent u op zoek naar een woning die volledig vernieuwd wordt, maar waar u nog uw eigen woonwensen kunt realiseren? Dan is dit een unieke opportuniteit.Deze VRIJSTAANDE WONING in Zedelgem wordt momenteel grondig gerenoveerd en biedt toekomstige eigenaars de mogelijkheid om, afhankelijk van het stadium van de werken, nog mee keuzes te maken inzake afwerking en inrichting.De woning beschikt over een bewoonbare oppervlakte van circa 150 m² en omvat onder meer een ruime leefruimte, keuken, badkamer en 2/3 volwaardige slaapkamers.Op het perceel van 624 m² bevindt zich bovendien een ruim BIJGEBOUW van",
      "firstSeen": "2026-12-04T06:52:04.124Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -224,7 +224,7 @@
   {
    "id": "immoweb-22039317",
    "firstSeen": "2026-12-04T06:52:04.124Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -256,7 +256,7 @@
      "publicSale": false,
      "description": "INVESTERING IN VASTGOED OP LIJFRENTE",
      "firstSeen": "2026-12-04T06:52:04.124Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX56052": {
@@ -282,7 +282,7 @@
      "publicSale": false,
      "description": "ZELF NIET ONMIDDELLIJK BEWOONBAAR: INVESTERING IN VASTGOED OP LIJFRENTE! MEER INFO: ### Het boeket bedraagt 75.000 EURO en de maandelijkse lijfrente 769 EURO. Deze rente dient betaald te worden gedurende een maximumtermijn van 20 jaar. Na deze periode betalen de verkopers (M 61 jaar - V 59 jaar) een vooraf overeengekomen huurprijs. U zal NOOIT de huidige geschatte waarde van 425.000 EURO betalen. Bovendien blijft de betaling van de onroerende voorheffing ten laste van de verkopers zolang zij het gratis recht van bewoning behouden. Deze gemoderniseerde en goed onderhouden woning met 3 slaapkame",
      "firstSeen": "2026-12-04T06:52:04.124Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -311,7 +311,7 @@
   {
    "id": "immoweb-22028838",
    "firstSeen": "2026-11-30T17:07:12.427Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -343,7 +343,7 @@
      "publicSale": false,
      "description": "ALLEENSTAANDE WONING MET 4 SLAAPKAMERS, GARAGE EN VEEL PO...",
      "firstSeen": "2026-11-30T17:07:12.427Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX54303": {
@@ -369,7 +369,7 @@
      "publicSale": false,
      "description": "Op zoek naar een gezinswoning die je volledig naar eigen smaak kan inrichten? Deze alleenstaande woning geniet van een gunstige ligging met winkels, openbaar vervoer en belangrijke invalswegen in de nabije omgeving. Via de inkomhal bereiken we de lichtrijke leefruimte met plaats voor een ruime zit- en eethoek. Aansluitend bevindt zich de ruime keuken. Verder beschikt het gelijkvloers over een praktische berging, ingang naar droge kelder, een wasplaats, een afzonderlijk toilet en een badkamer met ligbad en wastafel.Op de eerste verdieping geeft de nachthal toegang tot 4 slaapkamers en een bergi",
      "firstSeen": "2026-12-01T07:48:03.553Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -396,7 +396,7 @@
   {
    "id": "immoweb-22027138",
    "firstSeen": "2026-11-30T17:07:12.427Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -428,7 +428,7 @@
      "publicSale": false,
      "description": "CHARMANT HUIS MET 3 SLAAPKAMERS & EPC D",
      "firstSeen": "2026-11-30T17:07:12.427Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -455,7 +455,7 @@
   {
    "id": "immoweb-22026505",
    "firstSeen": "2026-11-29T14:23:35.209Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -487,7 +487,7 @@
      "publicSale": false,
      "description": "Recente, lichtrijke woning met zeer ruime garage!",
      "firstSeen": "2026-11-29T14:23:35.209Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:3b7117c5-4524989": {
@@ -513,7 +513,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-29T14:23:35.209Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -628,7 +628,7 @@
   {
    "id": "immoweb-22023155",
    "firstSeen": "2026-11-27T15:17:21.672Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -660,7 +660,7 @@
      "publicSale": false,
      "description": "Woning met twee slaapkamers en tuin te koop in Sint-Michiels",
      "firstSeen": "2026-11-27T15:17:21.672Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -746,7 +746,7 @@
   {
    "id": "immoweb-22013085",
    "firstSeen": "2026-11-24T02:57:20.387Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -778,7 +778,7 @@
      "publicSale": false,
      "description": "Te renoveren gezinswoning met zuidtuin, veranda en garage i",
      "firstSeen": "2026-11-24T02:57:20.387Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX48697": {
@@ -804,7 +804,7 @@
      "publicSale": false,
      "description": "In een kindvriendelijke woonwijk aan het Kaproenenhof in Brugge ligt deze te renoveren rijwoning met drie slaapkamers, een ruime veranda en een zuidgerichte tuin. De woning staat op een perceel van circa 183 m² en biedt ruimte om ze naar eigen smaak te vernieuwen. Op het gelijkvloers kom je binnen via de inkomhal met apart toilet. Verder zijn er een leefruimte, een aparte keuken en een ruime veranda die in 2018 werd vernieuwd. Dankzij de grote ramen geniet je er van veel daglicht en zicht op de tuin. De woning beschikt ook over een inpandige garage met bergruimte en een oprit. Op de eerste ver",
      "firstSeen": "2026-11-24T02:57:20.387Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:2580006c-9116088": {
@@ -830,7 +830,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-24T02:57:20.387Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -859,7 +859,7 @@
   {
    "id": "immoweb-22013028",
    "firstSeen": "2026-11-24T02:57:20.387Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -891,7 +891,7 @@
      "publicSale": false,
      "description": "Ruime, lichtrijke gezinswoning (4 slpks) met tuin + 2x ga...",
      "firstSeen": "2026-11-24T02:57:20.387Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:3b7117c5-4521345": {
@@ -917,7 +917,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-24T02:57:20.387Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -945,7 +945,7 @@
   {
    "id": "immoweb-22012541",
    "firstSeen": "2026-11-24T02:57:20.387Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -977,7 +977,7 @@
      "publicSale": false,
      "description": "Lichtrijk en opgefrist huis te koop in Zedelgem",
      "firstSeen": "2026-11-24T02:57:20.387Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -1004,7 +1004,7 @@
   {
    "id": "immoweb-22008900",
    "firstSeen": "2026-11-22T01:26:12.336Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -1036,7 +1036,7 @@
      "publicSale": false,
      "description": "Ruime gezinswoning met tuin en garage in Sint-Michiels",
      "firstSeen": "2026-11-22T01:26:12.336Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -1063,7 +1063,7 @@
   {
    "id": "immoweb-22008471",
    "firstSeen": "2026-11-21T13:34:28.112Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -1121,7 +1121,7 @@
      "publicSale": false,
      "description": "Gezinswoning met garage te Aartrijke",
      "firstSeen": "2026-11-23T16:10:29.503Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -1148,7 +1148,7 @@
   {
    "id": "immoweb-22005354",
    "firstSeen": "2026-11-20T14:08:53.786Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -1180,7 +1180,7 @@
      "publicSale": false,
      "description": "Te renoveren woning met 3 slaapkamers te Brugge (Sint-And...",
      "firstSeen": "2026-11-20T14:08:53.786Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX43637": {
@@ -1206,7 +1206,7 @@
      "publicSale": false,
      "description": "Deze te renoveren woning is gelegen op een mooi perceel van 496 m², in het hartje van Sint-Andries. Dankzij de centrale ligging bevinden winkels, openbaar vervoer, de autosnelweg en diverse recreatiemogelijkheden zich op korte afstand.De woning heeft indeling als volgt: inkomhal, ruime woonkamer, afzonderlijke eetplaats, keuken, veranda en een praktische berging. Op de eerste verdieping: nachthal, drie volwaardige slaapkamers en badkamer. Bovendien biedt de ruime zolder de mogelijkheid om een vierde slaapkamer te creëren.Een absolute troef van deze woning is de diepe, groene tuin die tal van m",
      "firstSeen": "2026-11-20T21:52:47.129Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:2580006c-9117406": {
@@ -1232,7 +1232,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-25T15:47:14.767Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -1262,7 +1262,7 @@
   {
    "id": "immoweb-22002833",
    "firstSeen": "2026-11-19T14:31:41.887Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -1294,7 +1294,7 @@
      "publicSale": false,
      "description": "Multifunctioneel pand met tal van mogelijkheden in het cent",
      "firstSeen": "2026-11-19T14:31:41.887Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -1321,7 +1321,7 @@
   {
    "id": "immoweb-21997517",
    "firstSeen": "2026-11-17T22:59:46.704Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -1353,7 +1353,7 @@
      "publicSale": false,
      "description": "Gezellige en instapklare woning met grote zuidgerichte tuin",
      "firstSeen": "2026-11-17T22:59:46.704Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -1380,7 +1380,7 @@
   {
    "id": "immoweb-21997425",
    "firstSeen": "2026-11-17T22:59:46.704Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -1412,7 +1412,7 @@
      "publicSale": false,
      "description": "je eigen vakantie plek aan het water in Jabbeke",
      "firstSeen": "2026-11-17T22:59:46.704Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -1439,7 +1439,7 @@
   {
    "id": "immoweb-21996190",
    "firstSeen": "2026-11-17T14:40:15.396Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -1497,7 +1497,7 @@
      "publicSale": false,
      "description": "Uniek project op een boogscheut van het stadscentrum",
      "firstSeen": "2026-11-23T16:10:29.503Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -1524,7 +1524,7 @@
   {
    "id": "immoweb-21994106",
    "firstSeen": "2026-11-16T23:46:46.019Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -1556,7 +1556,7 @@
      "publicSale": false,
      "description": "Ruime gezinswoning met 3 tot 4  slaapkamers, garage en zonn",
      "firstSeen": "2026-11-16T23:46:46.019Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "residentie:8643467": {
@@ -1757,7 +1757,7 @@
   {
    "id": "immoweb-21985684",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -1815,7 +1815,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -1843,7 +1843,7 @@
   {
    "id": "immoweb-21985432",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -1875,7 +1875,7 @@
      "publicSale": false,
      "description": "Ruime hoekwoning met 4 slpks op rustige ligging te St-Andri",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immoweb:21983139": {
@@ -1927,7 +1927,7 @@
      "publicSale": false,
      "description": "Halfopen te Sint-Andries",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immoweb:22012086": {
@@ -1953,7 +1953,7 @@
      "publicSale": false,
      "description": "Ruime gezinswoning op topligging in Sint-Andries",
      "firstSeen": "2026-11-23T16:10:29.503Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immoweb:22016142": {
@@ -1979,7 +1979,7 @@
      "publicSale": false,
      "description": "Charmante gezinswoning met tal van mogelijkheden",
      "firstSeen": "2026-11-25T00:53:22.218Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -2010,7 +2010,7 @@
   {
    "id": "immoweb-21762638",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -2042,7 +2042,7 @@
      "publicSale": false,
      "description": "Te renoveren woning in centrum Varsenare",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:6d5bae6d-4426777": {
@@ -2068,7 +2068,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -2098,7 +2098,7 @@
   {
    "id": "immoweb-21984565",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -2130,7 +2130,7 @@
      "publicSale": false,
      "description": "Halfopen woning met oprit en garage gelegen te Zedelgem",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -2158,7 +2158,7 @@
   {
    "id": "immoweb-21982974",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -2220,7 +2220,7 @@
      "publicSale": false,
      "description": "Volledig gerenoveerde woning (gezinswoning/kangoeroe/co-hou",
      "firstSeen": "2026-11-25T15:47:14.767Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -2310,7 +2310,7 @@
   {
    "id": "immoweb-21982550",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -2346,7 +2346,7 @@
      "publicSale": false,
      "description": "Knappe starterswoning vlakbij het historisch centrum van Br",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX40475": {
@@ -2424,7 +2424,7 @@
      "publicSale": false,
      "description": "Interessant opbrengsteigendom bestaande uit twee appartemen",
      "firstSeen": "2026-12-02T05:55:29.014Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:f51b673b-9122967": {
@@ -2450,7 +2450,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-12-02T05:55:29.014Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immoweb:22035903": {
@@ -2476,7 +2476,7 @@
      "publicSale": false,
      "description": "Eigendom met tal van mogelijkheden te Sint-Andries",
      "firstSeen": "2026-12-03T07:50:15.920Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -2506,7 +2506,7 @@
   {
    "id": "immoweb-21982547",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -2590,7 +2590,7 @@
      "publicSale": false,
      "description": "Charmante woning in hartje Aartrijke met 3 slaapkamers",
      "firstSeen": "2026-12-02T05:55:29.014Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -2618,7 +2618,7 @@
   {
    "id": "immoweb-21977834",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -2676,7 +2676,7 @@
      "publicSale": false,
      "description": "Huis met 4 slaapkamers op toplocatie",
      "firstSeen": "2026-12-04T23:21:02.472Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -2704,7 +2704,7 @@
   {
    "id": "immoweb-21981611",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -2736,7 +2736,7 @@
      "publicSale": false,
      "description": "Volledig te renoveren woning met 3 slaapkamers en tal van m",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -2766,7 +2766,7 @@
   {
    "id": "immoweb-21981578",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -2798,7 +2798,7 @@
      "publicSale": false,
      "description": "Te renoveren halfopen bebouwing met 3 slaapkamers",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immoweb:21981577": {
@@ -2824,7 +2824,7 @@
      "publicSale": false,
      "description": "Te renoveren halfopen bebouwing met 3 slaapkamers",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immoweb:21851344": {
@@ -2850,7 +2850,7 @@
      "publicSale": false,
      "description": "Karaktervolle halfopen woning met 3 slaapkamers en garage...",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBV95525": {
@@ -2876,7 +2876,7 @@
      "publicSale": false,
      "description": "Deze stevige halfopen bebouwing is gelegen in de gegeerde wijk Fort Zevenbergen te Sint-Andries en biedt heel wat potentieel voor wie op zoek is naar ruimte, een solide constructie en een uitstekende ligging. De woning dient gerenoveerd/opgefrist te worden, maar beschikt over mooie volumes en een aangename indeling. VANAF-PRIJS Indeling gelijkvloers: inkomhal, lichtrijke woonkamer met eetplaats, afzonderlijke ingerichte keuken, praktische berging/wasplaats en kelder. Buiten geniet u van een tuin met terras, oprit en een garage achteraan het perceel. Op de eerste verdieping bevinden zich 3 volw",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:2580006c-9074029": {
@@ -2928,7 +2928,7 @@
      "publicSale": false,
      "description": "Halfopen woning met 3 slaapkamers, garage en tuin in Sint-M",
      "firstSeen": "2026-11-25T15:47:14.767Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX49855": {
@@ -2954,7 +2954,7 @@
      "publicSale": false,
      "description": "Deze halfopen bel-etagewoning in de Stokveldewijk heeft een degelijke basis, een praktische indeling en vooral nog ruimte voor een eigen verhaal. Met drie slaapkamers, een garage en een aangename tuin is dit een woning die zich vlot laat aanpassen aan een nieuwe generatie bewoners. Op het gelijkvloers bevindt zich een ruime garage met aansluitende berging - die ook kan omgeturnd worden tot bureau / hobbyruimte /de slaapkamer - en rechtstreekse toegang tot de tuin. Handig voor fietsen, voorraad, hobby’s of gewoon alles wat je liever niet in de woonkamer ziet staan. Een verdieping hoger ligt de ",
      "firstSeen": "2026-11-25T15:47:14.767Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -2987,7 +2987,7 @@
   {
    "id": "immoweb-21981326",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -3019,7 +3019,7 @@
      "publicSale": false,
      "description": "Centraal gelegen open bebouwing met tuinn parking en garage",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -3047,7 +3047,7 @@
   {
    "id": "immoweb-21905175",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -3079,7 +3079,7 @@
      "publicSale": false,
      "description": "Vakantiewoning in het domein Klein Strand te Jabbeke",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immoweb:21976507": {
@@ -3105,7 +3105,7 @@
      "publicSale": false,
      "description": "Prachtige chalet op uitstekende ligging binnen domein Kle...",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX36764": {
@@ -3131,7 +3131,7 @@
      "publicSale": false,
      "description": "Op het gekende recreatiedomein Klein Strand bevindt zich deze charmante alleenstaande vakantiewoning.Dankzij de rustige ligging en de vele faciliteiten in de directe omgeving vormt dit de ideale uitvalsbasis voor wie op zoek is naar een tweede verblijf of een interessante investering. Uw domicilie kan hier niet worden geplaatst.Het domein staat bekend om zijn unieke setting aan een recreatiemeer met strand en biedt tal van ontspanningsmogelijkheden. Bovendien geniet u hier van een vlotte verbinding naar zowel Brugge als de Belgische kust.Bij het binnenkomen geniet u meteen van een open en aang",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -3162,7 +3162,7 @@
   {
    "id": "immoweb-21979908",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -3194,7 +3194,7 @@
      "publicSale": false,
      "description": "Te renoveren woning met zuidwest gerichte tuin.",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -3224,7 +3224,7 @@
   {
    "id": "immoweb-21976712",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -3256,7 +3256,7 @@
      "publicSale": false,
      "description": "Renovatiekans met zonnige tuin en achteruitgang",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX35800": {
@@ -3282,7 +3282,7 @@
      "publicSale": false,
      "description": "Geen afgewerkt verhaal, wel een goede basis om er zelf één van te maken. Deze rijwoning in de Zandstraat in Sint-Andries biedt 107 m² bewoonbare oppervlakte op een perceel van 233 m², met achteraan een diepe zuid gerichte tuin. Op het gelijkvloers volgen zithoek, eetkamer en keuken elkaar op, aangevuld met een wasruimte en badkamer. De hoge ramen zorgen voor aangenaam daglicht en geven de leefruimtes meer ruimtelijkheid dan je op het eerste gezicht zou verwachten. Op de verdieping bevinden zich twee slaapkamers. De deels ingerichte zolderruimte met dakraam biedt een relatief makkelijke mogelij",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:2580006c-9103828": {
@@ -3308,7 +3308,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -3424,7 +3424,7 @@
   {
    "id": "immoweb-21976080",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -3456,7 +3456,7 @@
      "publicSale": false,
      "description": "Charmante woning met uitweg achteraan nabij het centrum",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immoweb:21911656": {
@@ -3534,7 +3534,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-20T14:08:53.786Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -3562,7 +3562,7 @@
   {
    "id": "immoweb-21974221",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -3594,7 +3594,7 @@
      "publicSale": false,
      "description": "Instapklare woning met 3 slaapkamers en verrassend diepe, z",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "residentie:8640737": {
@@ -3649,7 +3649,7 @@
   {
    "id": "immoweb-21973598",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -3737,7 +3737,7 @@
      "publicSale": false,
      "description": "Te renoveren woning met garage en veel potentieel",
      "firstSeen": "2026-11-27T00:40:34.073Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX50701": {
@@ -3763,7 +3763,7 @@
      "publicSale": false,
      "description": "Op een absolute toplocatie in Sint-Michiels bevindt zich deze verrassend ruime, te renoveren gezinswoning. Hét grote pluspunt is het zon-georienteerde perceel van 322 m² met een zeldzame dubbele toegankelijkheid. Naast de hoofdinkom via de Rijselstraat beschikt de eigendom aan de achterzijde namelijk over een praktische uitweg met een afzonderlijke garage die rechtstreeks uitgeeft op de Tillegemstraat. Met een bruikbare vloeroppervlakte van ongeveer 198 m² biedt het pand een uitzonderlijk stevige basis en volop potentieel. Via de inkomhal op het gelijkvloers betreedt u de royale leefruimte. Aa",
      "firstSeen": "2026-11-27T00:40:34.073Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -3793,7 +3793,7 @@
   {
    "id": "immoweb-21973154",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -3825,7 +3825,7 @@
      "publicSale": false,
      "description": "Instapklare stadswoning in centrum Oudenburg",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "residentie:7225846": {
@@ -3880,7 +3880,7 @@
   {
    "id": "immoweb-21972759",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -3912,7 +3912,7 @@
      "publicSale": false,
      "description": "Warme alleenstaande woning met grote tuin in het hartje van",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -3940,7 +3940,7 @@
   {
    "id": "immoweb-21970956",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -3972,7 +3972,7 @@
      "publicSale": false,
      "description": "Ruime woonst met veel potentieel!",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -4000,7 +4000,7 @@
   {
    "id": "immoweb-21969976",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -4118,7 +4118,7 @@
      "publicSale": false,
      "description": "Unieke kleine verkaveling te Zedelgem",
      "firstSeen": "2026-12-02T05:55:29.014Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immoweb:22038528": {
@@ -4144,7 +4144,7 @@
      "publicSale": false,
      "description": "Energiezuinige gezinswoning met tuin en parkeerplaats!",
      "firstSeen": "2026-12-04T06:52:04.124Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -4173,7 +4173,7 @@
   {
    "id": "immoweb-21960615",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -4231,7 +4231,7 @@
      "publicSale": false,
      "description": "Te renoveren halfopen woning met veel potentieel",
      "firstSeen": "2026-11-20T14:08:53.786Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -4261,7 +4261,7 @@
   {
    "id": "immoweb-21968489",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -4293,7 +4293,7 @@
      "publicSale": false,
      "description": "Charmante te renoveren halfopen woning met garage en ruime t",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -4323,7 +4323,7 @@
   {
    "id": "immoweb-21968466",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -4381,7 +4381,7 @@
      "publicSale": false,
      "description": "Centrale instapklare woning met tuin en garage in het centru",
      "firstSeen": "2026-11-18T14:16:26.702Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -4409,7 +4409,7 @@
   {
    "id": "immoweb-21966863",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -4441,7 +4441,7 @@
      "publicSale": false,
      "description": "Leuke woning met bijhorende weide op 1800m2",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -4469,7 +4469,7 @@
   {
    "id": "immoweb-21963833",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -4501,7 +4501,7 @@
      "publicSale": false,
      "description": "Gelijkvloerse bungalow met 3 slaapkamers en open verzichten in Oudenburg Te Koop",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -4529,7 +4529,7 @@
   {
    "id": "immoweb-21960798",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -4561,7 +4561,7 @@
      "publicSale": false,
      "description": "3-slaapkamerwoning met garage te Sint-Michiels",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -4589,7 +4589,7 @@
   {
    "id": "immoweb-21960053",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -4677,7 +4677,7 @@
      "publicSale": false,
      "description": "Recente, lichtrijke woning met zeer ruime garage!",
      "firstSeen": "2026-11-27T00:40:34.073Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:3b7117c5-4522802": {
@@ -4703,7 +4703,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-27T00:40:34.073Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -4792,7 +4792,7 @@
   {
    "id": "immoweb-21955625",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -4824,7 +4824,7 @@
      "publicSale": false,
      "description": "Handelswoning op topligging te Aartrijke",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "residentie:8640286": {
@@ -4939,7 +4939,7 @@
   {
    "id": "immoweb-21952058",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [],
    "ads": {
@@ -4966,7 +4966,7 @@
      "publicSale": false,
      "description": "8 nieuwe sociale koopwoningen in Westkerke - Oudenburg",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -4994,7 +4994,7 @@
   {
    "id": "immoweb-21950400",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -5026,7 +5026,7 @@
      "publicSale": false,
      "description": "Leuke woning met terras op enkele passen van de Smedenpoort!",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX11044": {
@@ -5080,7 +5080,7 @@
   {
    "id": "immoweb-21890446",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -5112,7 +5112,7 @@
      "publicSale": false,
      "description": "Woning met veel potentieel in fietsstraat in Sint-Michiels",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immoweb:21907671": {
@@ -5138,7 +5138,7 @@
      "publicSale": false,
      "description": "Charmante woning op een gegeerde locatie in Sint-Michiels...",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -5167,7 +5167,7 @@
   {
    "id": "immoweb-21948590",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -5199,7 +5199,7 @@
      "publicSale": false,
      "description": "Bijzondere loftwoning binnen KMO-omgeving",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immoweb:21876181": {
@@ -5225,7 +5225,7 @@
      "publicSale": false,
      "description": "Bijzondere loftwoning binnen KMO-omgeving",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX26225": {
@@ -5251,7 +5251,7 @@
      "publicSale": false,
      "description": "Deze bijzondere loftwoning bevindt zich op een nieuwe bedrijfssite en geniet van een mooi open uitzicht over de velden. De woning is discreet gelegen in de site wordt volledig instapklaar afgewerkt en biedt alle hedendaags wooncomfort met aandacht voor energiezuinigheid. Dankzij het E-peil van 18, de warmtepomp, zonnepanelen en het ventilatiesysteem bent u verzekerd van een comfortabele en duurzame woning.De benedenverdieping is ingericht als volgt: inkomhall, gezellige open leefruimte met geïnstalleerde keuken; je ervaart een instant aangenaam gevoel van ruimte en natuurlijke lichtinval. Aans",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX03048": {
@@ -5277,7 +5277,7 @@
      "publicSale": false,
      "description": "Deze bijzondere loftwoning bevindt zich op een nieuwe bedrijfssite en geniet van een mooi open uitzicht over de velden. De woning is discreet gelegen in de site en wordt verkocht in de huidige, actueel afgewerkte staat (elektriciteit, bevloeringen, ...) aan de vermelde prijs. Er bestaat evenwel de mogelijkheid om de woning verder te laten afwerken mits meerprijs.De woning biedt alle hedendaags wooncomfort met aandacht voor energiezuinigheid. Dankzij het E-peil van 18, de warmtepomp, zonnepanelen en het ventilatiesysteem bent u verzekerd van een comfortabele en duurzame woning.De benedenverdiep",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -5305,7 +5305,7 @@
   {
    "id": "immoweb-21948112",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -5389,7 +5389,7 @@
      "publicSale": false,
      "description": "RECENT VERNIEUWDE 3 à 4-slaapkamerwoning met TUIN op 410m²",
      "firstSeen": "2026-12-04T06:52:04.124Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX56136": {
@@ -5415,7 +5415,7 @@
      "publicSale": false,
      "description": "SINT-MICHIELS - STARTPRIJS – RECENT VERNIEUWDE 3 à 4-slaapkamerwoning met TUIN op 410m² perceeloppervlakte. Enkele sterke woonelementen zijn o.a. de inkom, leefruimte, ingerichte keuken met ontbijthoek, berging/wasplaats, gelijkvloerse doucheruimte, slaapkamers, badkamer met ligbad en douche, tuin met terras,… GOEDGEKEURDE ELEKTRICITEIT, dubbele beglazing, CV op aardgas, geïsoleerd dak,… Huurmogelijkheid van een garage. Deze woning wordt u aangeboden met een startprijs. Qua inrichtingen en ligging, een garantie op COMFORTABEL WONEN. EPC 226 kWh/m² - label C. Sted. in aanvraag.",
      "firstSeen": "2026-12-04T06:52:04.124Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -5443,7 +5443,7 @@
   {
    "id": "immoweb-21947330",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -5475,7 +5475,7 @@
      "publicSale": false,
      "description": "TE RENOVEREN BURGERWONING, Torhoutse Steenweg 350",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -5505,7 +5505,7 @@
   {
    "id": "immoweb-21943455",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -5537,7 +5537,7 @@
      "publicSale": false,
      "description": "Licht op te frissen rijwoning met 3 slaapkamers, zolder en",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:f51b673b-9091440": {
@@ -5563,7 +5563,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -5591,7 +5591,7 @@
   {
    "id": "immoweb-21588802",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -5623,7 +5623,7 @@
      "publicSale": false,
      "description": "HALFOPEN BEBOUWING MET OPEN ZICHT",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBV96932": {
@@ -5649,7 +5649,7 @@
      "publicSale": false,
      "description": "Rustig gelegen halfopen bebouwing met prachtig zicht op de polders en een ruime tuin. Ideale ligging vlakbij het centrum van Oudenburg en Gistel, met vlotte verbinding richting Oostende. Scholen en winkels bevinden zich in de nabije omgeving. De woning dient gerenoveerd te worden, maar biedt heel wat potentieel. Op het gelijkvloers bevindt zich momenteel één slaapkamer, die ook perfect een andere invulling kan krijgen, zoals een bureau, hobbyruimte of extra leefruimte. Op de verdieping zijn er nog drie slaapkamers en een polyvalente ruimte aanwezig. Deze woning is ideaal voor wie wil genieten ",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -5737,7 +5737,7 @@
   {
    "id": "immoweb-21936897",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -5769,7 +5769,7 @@
      "publicSale": false,
      "description": "Te renoveren woonst, ook voor nieuwbouwproject in Zedelgem",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX22491": {
@@ -5795,7 +5795,7 @@
      "publicSale": false,
      "description": "Te renoveren pand op ruim perceel – ook ideaal voor nieuwbouwproject – centraal gelegen langs belangrijke verkeersas in Zedelgem Op zoek naar een strategisch gelegen eigendom met potentieel? Dit te renoveren pand op een royaal perceel biedt talloze mogelijkheden: grondige renovatie, herbestemming of ontwikkeling tot nieuwbouwproject (onder voorbehoud van vergunningen). U geniet hierbij van de 6% BTW regeling voor wederopbouw van woningen. Dankzij de ligging langs een belangrijke verkeersas in Zedelgem geniet u van maximale visibiliteit, vlotte bereikbaarheid en een sterke connectie met omligge",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -5826,7 +5826,7 @@
   {
    "id": "immoweb-21933371",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -5858,7 +5858,7 @@
      "publicSale": false,
      "description": "5.1% IRR - Halfopen woning met garage en tuin — verkoop op l",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -5886,7 +5886,7 @@
   {
    "id": "immoweb-21664076",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -5970,7 +5970,7 @@
      "publicSale": false,
      "description": "Karaktervolle instapklare hoekwoning met inpandige garage e",
      "firstSeen": "2026-12-02T05:55:29.014Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "residentie:8648025": {
@@ -6145,7 +6145,7 @@
   {
    "id": "immoweb-21906513",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -6233,7 +6233,7 @@
      "publicSale": false,
      "description": "Energiezuinige en instapklare woning op uitstekende liggi...",
      "firstSeen": "2026-12-04T06:52:04.124Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -6261,7 +6261,7 @@
   {
    "id": "immoweb-21902242",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -6293,7 +6293,7 @@
      "publicSale": false,
      "description": "Woning met grote tuin",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:89dac44b-4478853": {
@@ -6319,7 +6319,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -6347,7 +6347,7 @@
   {
    "id": "immoweb-21898264",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -6379,7 +6379,7 @@
      "publicSale": false,
      "description": "Alleenstaande statige woning met tuin te Veldegem",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:f51b673b-9076126": {
@@ -6405,7 +6405,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -6433,7 +6433,7 @@
   {
    "id": "immoweb-21895582",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -6465,7 +6465,7 @@
      "publicSale": false,
      "description": "Instapklare woning met dubbele garage, 3 kamers en zongeric",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "residentie:8634963": {
@@ -6752,7 +6752,7 @@
   {
    "id": "immoweb-21763211",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -6784,7 +6784,7 @@
      "publicSale": false,
      "description": "Knappe woonst met mogelijkheden!",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -6812,7 +6812,7 @@
   {
    "id": "immoweb-21873878",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -6844,7 +6844,7 @@
      "publicSale": false,
      "description": "Rijwoning met 4 slaapkamers, zonnepanelen en batterij",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX02074": {
@@ -6870,7 +6870,7 @@
      "publicSale": false,
      "description": "Deze charmante rijwoning op een centrale ligging in Sint-Andries biedt een mooie combinatie van wooncomfort, een praktische indeling en potentieel. Met maar liefst 4 slaapkamers, een extra zolderruimte, zonnepanelen en een thuisbatterij is dit een interessante woning voor starters, gezinnen of handige kopers die de woning verder naar eigen smaak willen opfrissen. Op het gelijkvloers beschikt de woning over een open leefruimte met keuken, eetplaats en living. Daarnaast is er een badkamer met inloopdouche en dubbele lavabo. Achteraan bevindt zich een koer, ideaal als aangename buitenruimte. Op d",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBW93342": {
@@ -6896,7 +6896,7 @@
      "publicSale": false,
      "description": "OOSTKAMP - STARTPRIJS – VLOT BEREIKBAAR woonhuis (4 slaapkamers, garage, parkeergelegenheid,…) met tal van mogelijkheden. TUIN met groot terras omgeven door veel groen. Dit geheel wordt u aangeboden met een startprijs. Tot. opp. 340m². Asbestveilig, goedgekeurde elektriciteit, alarmsysteem,… De bruikbare oppervlakte bedraagt 349m². De ligging nabij een belangrijke verkeersas heeft een BIJZONDER VLOTTE VERBINDING. VEEL POTENTIEEL. Bezoek, kom en ontdek. EPC label F. Vg/Gvkr/Wg/Gmo/Gvv",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -6924,7 +6924,7 @@
   {
    "id": "immoweb-21868615",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -6956,7 +6956,7 @@
      "publicSale": false,
      "description": "Instapklare gezinswoning met 3 slaapkamers, inpandige garage",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -6984,7 +6984,7 @@
   {
    "id": "immoweb-21625399",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -7016,7 +7016,7 @@
      "publicSale": false,
      "description": "Woonhuis met mogelijkheid tot handelszaak te koop in het ce",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "residentie:8605101": {
@@ -7071,7 +7071,7 @@
   {
    "id": "immoweb-21858590",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -7133,7 +7133,7 @@
      "publicSale": false,
      "description": "Rijwoning met 4 slaapkamers",
      "firstSeen": "2026-11-18T14:16:26.702Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -7161,7 +7161,7 @@
   {
    "id": "immoweb-21847366",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -7193,7 +7193,7 @@
      "publicSale": false,
      "description": "VLOT BEREIKBAAR woonhuis",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -7221,7 +7221,7 @@
   {
    "id": "immoweb-21659286",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -7253,7 +7253,7 @@
      "publicSale": false,
      "description": "Kwaliteitsvolle nieuwbouwwoning met 3 slpk, garage en tuin",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:6d5bae6d-4397603": {
@@ -7279,7 +7279,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -7309,7 +7309,7 @@
   {
    "id": "immoweb-21834490",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -7341,7 +7341,7 @@
      "publicSale": false,
      "description": "Bel-etage met 2 slaapkamers,  aangenaam dakterras en garage",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -7429,7 +7429,7 @@
   {
    "id": "immoweb-21822964",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -7543,7 +7543,7 @@
      "publicSale": false,
      "description": "Comfortabele woning met 4 slaapkamers op een uitstekende li",
      "firstSeen": "2026-11-28T21:48:33.710Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:2580006c-9120392": {
@@ -7569,7 +7569,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-28T21:48:33.710Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBX52744": {
@@ -7595,7 +7595,7 @@
      "publicSale": false,
      "description": "Dit huis met zijn charmante gevel is gelegen in een rustige en gegeerde buurt in Sint-Andries, op korte afstand van het centrum van Brugge. Dankzij de vlotte verbindingen, winkels, scholen en openbaar vervoer in de nabije omgeving geniet je hier van een uitstekende ligging. De beschermde gevel geeft de woning bovendien een karaktervolle uitstraling. De woning beschikt over een woonkamer, keuken en een volledig verharde tuin waar je de hele dag door zon hebt. Verder zijn er vier volwaardige slaapkamers en een vernieuwde badkamer. De woning werd de voorbije jaren grotendeels aangepakt. Zo werd r",
      "firstSeen": "2026-11-29T14:23:35.209Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -7623,7 +7623,7 @@
   {
    "id": "immoweb-21817395",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -7655,7 +7655,7 @@
      "publicSale": false,
      "description": "Handelspand met woonst gelegen te Oudenburg",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -7683,7 +7683,7 @@
   {
    "id": "immoweb-21811319",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -7715,7 +7715,7 @@
      "publicSale": false,
      "description": "COMFORTABEL nabij centrum en station gelegen gesloten bebou",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -7743,7 +7743,7 @@
   {
    "id": "immoweb-21796508",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -7775,7 +7775,7 @@
      "publicSale": false,
      "description": "Solide woning op rustig locatie te Loppem",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -7803,7 +7803,7 @@
   {
    "id": "immoweb-21790821",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -7839,7 +7839,7 @@
      "publicSale": false,
      "description": "GEZELLIGE DORPSWONING MET TUIN",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immoweb:22024420": {
@@ -7865,7 +7865,7 @@
      "publicSale": false,
      "description": "Ruime gezinswoning met 4 slaapkamers, tuin en loods in ce...",
      "firstSeen": "2026-11-27T15:17:21.672Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -7954,7 +7954,7 @@
   {
    "id": "immoweb-21781505",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -7986,7 +7986,7 @@
      "publicSale": false,
      "description": "Ruime gezinswoning met 4 slaapkamers en grote tuin in Sint-",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -8014,7 +8014,7 @@
   {
    "id": "immoweb-21747757",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -8046,7 +8046,7 @@
      "publicSale": false,
      "description": "Goed gelegen te renoveren woonhuis (St Andries)",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -8076,7 +8076,7 @@
   {
    "id": "immoweb-21776901",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -8108,7 +8108,7 @@
      "publicSale": false,
      "description": "Luxueus vakantieverblijf voor 5 personen te Jabbeke",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -8136,7 +8136,7 @@
   {
    "id": "immoweb-21768300",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -8168,7 +8168,7 @@
      "publicSale": false,
      "description": "RUIME gezinswoningen PAL in CENTRUM, met ACHTERWEGEL!!",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immoweb:21491175": {
@@ -8194,7 +8194,7 @@
      "publicSale": false,
      "description": "VERRASSEND RUIME gezinswoningen PAL in CENTRUM, met ACHTE...",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immoweb:20743805": {
@@ -8220,7 +8220,7 @@
      "publicSale": false,
      "description": "Nieuwbouw centrum Aartrijke",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBW67971": {
@@ -8246,7 +8246,7 @@
      "publicSale": false,
      "description": "Deze DEGELIJKE NIEUWBOUWWONINGEN bevinden zich PAL in het CENTRUM van AARTRIJKE, dit op gelegen op wandelafstand van basisschool, buurtwinkels en bushalte.Er worden 2 halfopen en 2 gesloten bebouwingen opgericht, een extra TROEF van deze woningen is, dat de achterliggende tuin telkens bereikbaar is via ACHTERWEGEL!Daarnaast wordt er HEEL wat AANDACHT besteedt aan ENERGIEZUINIGHEID door o.m. vloerverwarming op glvl en verdieping, alsook aanwezigheid zonnepanelen.De woningen omvatten op het gelijkvloerse een inkomhal, afzonderlijk toilet, lichtrijke woonkamer met open ingerichte keuken en bergin",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immovlan:RBV69061": {
@@ -8272,7 +8272,7 @@
      "publicSale": false,
      "description": "Deze DEGELIJKE NIEUWBOUWWONINGEN bevinden zich PAL in het CENTRUM van AARTRIJKE, dit op gelegen op wandelafstand van basisschool, buurtwinkels en bushalte.Er worden 2 halfopen en 2 gesloten bebouwingen opgericht, een extra TROEF van deze woningen is, dat de achterliggende tuin telkens bereikbaar is via ACHTERWEGEL!Daarnaast wordt er HEEL wat AANDACHT besteedt aan ENERGIEZUINIGHEID door o.m. vloerverwarming op glvl en verdieping, alsook aanwezigheid zonnepanelen.De woningen omvatten op het gelijkvloerse een inkomhal, afzonderlijk toilet, lichtrijke woonkamer met open ingerichte keuken en bergin",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -8303,7 +8303,7 @@
   {
    "id": "immoweb-21731020",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -8335,7 +8335,7 @@
      "publicSale": false,
      "description": "Ruime woning op een landelijke ligging in Zedelgem",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "residentie:8621807": {
@@ -8390,7 +8390,7 @@
   {
    "id": "immoweb-21731015",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -8422,7 +8422,7 @@
      "publicSale": false,
      "description": "Instapklare rijwoning met garage op toplocatie in hartje Si",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "residentie:8609215": {
@@ -8477,7 +8477,7 @@
   {
    "id": "immoweb-21720341",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [],
    "ads": {
@@ -8504,7 +8504,7 @@
      "publicSale": false,
      "description": "Nieuwbouw koppelwoning in de Sarkoheemstraat te Jabbeke",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -8534,7 +8534,7 @@
   {
    "id": "immoweb-21682287",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -8566,7 +8566,7 @@
      "publicSale": false,
      "description": "Te renoveren handelszaak met woonst.",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -8596,7 +8596,7 @@
   {
    "id": "immoweb-21676465",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [],
    "ads": {
@@ -8623,7 +8623,7 @@
      "publicSale": false,
      "description": "Nieuwbouwwoningen met 3 slaapkamers en tuin in Westkerke",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -8653,7 +8653,7 @@
   {
    "id": "immoweb-21563905",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -8685,7 +8685,7 @@
      "publicSale": false,
      "description": "Halfopen gezinswoning met 3 slaapkamers en prachtige tuin...",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -8713,7 +8713,7 @@
   {
    "id": "immoweb-21497304",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -8775,7 +8775,7 @@
      "publicSale": false,
      "description": "Centraal gelegen woning met garage en tuin.",
      "firstSeen": "2026-11-28T14:20:30.035Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -8803,7 +8803,7 @@
   {
    "id": "immoweb-20609941",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -8835,7 +8835,7 @@
      "publicSale": false,
      "description": "Herberg te koop te Westkerke",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "kantoren:f51b673b-8935431": {
@@ -8861,7 +8861,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -8889,7 +8889,7 @@
   {
    "id": "immoweb-21043808",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -8921,7 +8921,7 @@
      "publicSale": false,
      "description": "Te renoveren vrijstaande woning met prachtig uitzicht in na",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -8951,7 +8951,7 @@
   {
    "id": "immoweb-20562901",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -8983,7 +8983,7 @@
      "publicSale": false,
      "description": "Kleinschalige verkaveling OUDENBURG",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -9011,7 +9011,7 @@
   {
    "id": "zimmo-LSF42",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -9073,7 +9073,7 @@
      "publicSale": false,
      "description": "Gezellige woning met diepe tuin en 3 kamers nabij centrum O",
      "firstSeen": "2026-11-21T13:34:28.112Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -9157,7 +9157,7 @@
   {
    "id": "zimmo-LSIX8",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -9201,7 +9201,7 @@
      "publicSale": false,
      "description": "Ideaal gelegen woning net buiten de Brugse binnenstad. Ruime woning met een bureau (gelijkvloers), 3 slaapkamers, garage, grote veranda en zonnige tuin met 2 ruime bergingen. Er is een vlotte verbinding met de autosnelweg, fietsafstand van 't station en op wandelafstand van de Brugse binnenstad. De woning is voorzien van dubbel glas, centrale verwarming, geïsoleerd dak, ….. Zeer gegeerde ligging !!! (wg, gvv, gvg, gmo, gvkr). ### Voor meer info of een bezoek, contacteer ons ### of kom langs op ons kantoor te Hoefijzerlaan 1 ('t Zand) Brugge. - inkom met berging onder trap - living (tegels) - i",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     },
     "immoweb:22000364": {
@@ -9253,7 +9253,7 @@
      "publicSale": false,
      "description": "Energiezuinige woning ( label-A ) met 3 slaapkamers en grote",
      "firstSeen": "2026-12-04T06:52:04.124Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -9339,7 +9339,7 @@
   {
    "id": "immovlan-RBW28346",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -9371,7 +9371,7 @@
      "publicSale": false,
      "description": "Deze caravan staat op een mooi perceel op het domein \"Klein Strand\" te Jabbeke en heeft een gezellige leefruimte met open keuken, badkamer, 2 slaapkamers, terras, tuin en parkeerplaats. Deze wordt volledig ingericht en gemeubeld verkocht. Ideaal om even te ontspannen. ### Voor meer info of een bezoek, contacteer ons ### of kom langs op ons kantoor te Hoefijzerlaan 1 ('t Zand) Brugge. - living (vinyl) met TV \"Sony\" en mobiele airco \"Domo\" - open ingerichte keuken : dampkap, gaskookplaat, frigo en 2e frigo met diepvries en airfryer - badkamer : lavabo en douche - afzonderlijk toilet - 2 slaapkam",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -9457,7 +9457,7 @@
   {
    "id": "immovlan-RBV43895",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -9489,7 +9489,7 @@
      "publicSale": false,
      "description": "Deze woning is gelegen in de gezellige dorpskern van Loppem, op wandelafstand van verschillende handelszaken, de dorpsschool, openbaar vervoer en vlakbij belangrijke verbindingswegen. Op de gelijkvloerse verdieping vinden we een aangename leefruimte met eet- en zithoek, een keuken met een achterliggende badkamer. Vanuit de keuken is het terras toegankelijk. Op de eerste verdieping bevinden zich de masterbedroom en een polyvalente ruimte, die dienst kan doen als thuiskantoor of hobbyruimte. Via een vaste trap is de tweede verdieping toegankelijk waar een tweede, ruime slaapkamer gelegen is. Bij",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -9575,7 +9575,7 @@
   {
    "id": "kantoren-3b7117c5-4412229",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -9607,7 +9607,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -9635,7 +9635,7 @@
   {
    "id": "kantoren-3b7117c5-4409852",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -9667,7 +9667,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
@@ -9695,7 +9695,7 @@
   {
    "id": "kantoren-3b7117c5-4134858",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-06T14:31:28.648Z",
+   "lastSeen": "2026-12-06T22:24:51.543Z",
    "removedAt": null,
    "priceHistory": [],
    "ads": {
@@ -9722,7 +9722,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-06T14:31:28.648Z",
+     "lastSeen": "2026-12-06T22:24:51.543Z",
      "gone": false
     }
    },
