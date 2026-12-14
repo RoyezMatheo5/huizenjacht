@@ -4,34 +4,34 @@
   "sources": {
    "immoweb": {
     "ok": true,
-    "count": 108,
-    "lastOk": "2026-12-14T01:06:38.119Z",
+    "count": 0,
+    "lastOk": "2026-12-14T22:56:09.976Z",
     "failStreak": 0,
     "error": null
    },
    "immovlan": {
     "ok": true,
     "count": 23,
-    "lastOk": "2026-12-14T01:06:38.119Z",
+    "lastOk": "2026-12-14T22:56:09.976Z",
     "failStreak": 0,
     "error": null
    },
    "kantoren": {
     "ok": true,
     "count": 42,
-    "lastOk": "2026-12-14T01:06:38.119Z",
+    "lastOk": "2026-12-14T22:56:09.976Z",
     "failStreak": 0,
     "error": null
    },
    "residentie": {
     "ok": true,
-    "count": 35,
-    "lastOk": "2026-12-14T01:06:38.119Z",
+    "count": 34,
+    "lastOk": "2026-12-14T22:56:09.976Z",
     "failStreak": 0,
     "error": null
    }
   },
-  "lastRun": "2026-12-14T01:06:38.119Z",
+  "lastRun": "2026-12-14T22:56:09.976Z",
   "criteria": {
    "maxPrice": 350000,
    "minBedrooms": 2,
@@ -54,7 +54,7 @@
    "id": "immoweb-22061252",
    "firstSeen": "2026-12-11T22:06:56.827Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-12-11T22:06:56.827Z",
@@ -86,7 +86,7 @@
      "description": "Door het groen omgeven half-open woning met 3 slaapkamers...",
      "firstSeen": "2026-12-11T22:06:56.827Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Door het groen omgeven half-open woning met 3 slaapkamers...",
@@ -112,7 +112,7 @@
   {
    "id": "immoweb-22058629",
    "firstSeen": "2026-12-11T01:43:04.760Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -145,7 +145,7 @@
      "description": "Woning met potentieel, zonnig terras en garage te Oudenburg",
      "firstSeen": "2026-12-11T01:43:04.760Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "kantoren:f51b673b-9130727": {
      "source": "kantoren",
@@ -170,23 +170,23 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-12-11T01:43:04.760Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Woning met potentieel, zonnig terras en garage te Oudenburg",
-   "type": "HOUSE",
+   "title": "Woning",
+   "type": "Woning",
    "bedrooms": 3,
-   "livingArea": 100,
-   "plotArea": 304,
+   "livingArea": null,
+   "plotArea": null,
    "street": "Stationsstraat",
    "number": "94",
    "postcode": "8460",
    "locality": "Oudenburg",
-   "lat": 51.20491140000001,
-   "lon": 3.0053492,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/1baeb27b-b715-40d3-950a-e3773358e5ba/736x736/87bf5724caafb7580676a7337d3d741e.jpg",
-   "epc": "D",
+   "lat": null,
+   "lon": null,
+   "photo": "https://skarabeemediaweblink.cdn.360.zabun.be/Public/FileStore.ashx?reference=089229113214203020253250252233173248062080243115&noError=true",
+   "epc": null,
    "price": 178000,
    "agencies": [
     "Vastgoed Sinnaeve"
@@ -198,7 +198,7 @@
    "id": "immoweb-22057867",
    "firstSeen": "2026-12-11T01:43:04.760Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-12-11T01:43:04.760Z",
@@ -230,7 +230,7 @@
      "description": "Charmante halfopen bebouwing met tuin en terras in Loppem!",
      "firstSeen": "2026-12-11T01:43:04.760Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Charmante halfopen bebouwing met tuin en terras in Loppem!",
@@ -259,7 +259,7 @@
    "id": "immoweb-21648838",
    "firstSeen": "2026-12-09T04:09:26.510Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-12-09T04:09:26.510Z",
@@ -291,7 +291,7 @@
      "description": "Ruime half open bebouwing  met ruime garage/ berging te O...",
      "firstSeen": "2026-12-09T04:09:26.510Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Ruime half open bebouwing  met ruime garage/ berging te O...",
@@ -317,7 +317,7 @@
   {
    "id": "immoweb-22043952",
    "firstSeen": "2026-12-04T23:21:02.472Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -350,7 +350,7 @@
      "description": "Lichtrijke gezinswoning (4/5 slpks) met ruime garage, tui...",
      "firstSeen": "2026-12-04T23:21:02.472Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "kantoren:3b7117c5-4526490": {
      "source": "kantoren",
@@ -375,26 +375,25 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-12-04T23:21:02.472Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Lichtrijke gezinswoning (4/5 slpks) met ruime garage, tui...",
-   "type": "HOUSE",
+   "title": "Huis",
+   "type": "Huis",
    "bedrooms": 4,
-   "livingArea": 220,
-   "plotArea": 756,
+   "livingArea": null,
+   "plotArea": null,
    "street": "Hendrik Baekelandlaan",
    "number": "21",
    "postcode": "8211",
    "locality": "Aartrijke",
-   "lat": 51.11847119999999,
-   "lon": 3.095825,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/89910d22-6ed6-4ff1-8439-ca97994197c3/736x736/a070f487c0b3ef50a5f668b97b5d4d5d.jpg",
-   "epc": "D",
+   "lat": null,
+   "lon": null,
+   "photo": "https://files.zabun.be/upload/4538/images/ee4e35389c5a06b3ab9245e7f57f4a4475138e726e8cd306aea12ecee4a03a74.jpg",
+   "epc": null,
    "price": 239000,
    "agencies": [
-    "Immo Gryson Torhout",
     "Immo Gryson"
    ],
    "status": null,
@@ -403,7 +402,7 @@
   {
    "id": "immoweb-22039989",
    "firstSeen": "2026-12-04T06:52:04.124Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -436,7 +435,7 @@
      "description": "Volledig vernieuwde, alleenstaande WONING en ruime OPSLAG...",
      "firstSeen": "2026-12-04T06:52:04.124Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBX56423": {
      "source": "immovlan",
@@ -461,34 +460,32 @@
      "publicSale": false,
      "description": "Bent u op zoek naar een woning die volledig vernieuwd wordt, maar waar u nog uw eigen woonwensen kunt realiseren? Dan is dit een unieke opportuniteit.Deze VRIJSTAANDE WONING in Zedelgem wordt momenteel grondig gerenoveerd en biedt toekomstige eigenaars de mogelijkheid om, afhankelijk van het stadium van de werken, nog mee keuzes te maken inzake afwerking en inrichting.De woning beschikt over een bewoonbare oppervlakte van circa 150 m² en omvat onder meer een ruime leefruimte, keuken, badkamer en 2/3 volwaardige slaapkamers.Op het perceel van 624 m² bevindt zich bovendien een ruim BIJGEBOUW van",
      "firstSeen": "2026-12-04T06:52:04.124Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Volledig vernieuwde, alleenstaande WONING en ruime OPSLAG...",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 3,
    "livingArea": null,
-   "plotArea": 624,
+   "plotArea": null,
    "street": null,
    "number": null,
    "postcode": "8210",
    "locality": "Zedelgem",
    "lat": null,
    "lon": null,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/fb0ddf46-7465-4821-8631-cf47c3a2e1a6/736x736/44532176dfc355394a6f3262dd37c276.jpg",
+   "photo": "https://api-image.immovlan.be/v1/property/RBX56423/thumbnail-webp/Medium?h=280",
    "epc": null,
    "price": 295000,
-   "agencies": [
-    "Centro | Woonvastgoed"
-   ],
+   "agencies": [],
    "status": null,
    "flags": []
   },
   {
    "id": "immoweb-22039317",
    "firstSeen": "2026-12-04T06:52:04.124Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -521,7 +518,7 @@
      "description": "INVESTERING IN VASTGOED OP LIJFRENTE",
      "firstSeen": "2026-12-04T06:52:04.124Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBX56052": {
      "source": "immovlan",
@@ -546,27 +543,25 @@
      "publicSale": false,
      "description": "ZELF NIET ONMIDDELLIJK BEWOONBAAR: INVESTERING IN VASTGOED OP LIJFRENTE! MEER INFO: ### Het boeket bedraagt 75.000 EURO en de maandelijkse lijfrente 769 EURO. Deze rente dient betaald te worden gedurende een maximumtermijn van 20 jaar. Na deze periode betalen de verkopers (M 61 jaar - V 59 jaar) een vooraf overeengekomen huurprijs. U zal NOOIT de huidige geschatte waarde van 425.000 EURO betalen. Bovendien blijft de betaling van de onroerende voorheffing ten laste van de verkopers zolang zij het gratis recht van bewoning behouden. Deze gemoderniseerde en goed onderhouden woning met 3 slaapkame",
      "firstSeen": "2026-12-04T06:52:04.124Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "INVESTERING IN VASTGOED OP LIJFRENTE",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 3,
    "livingArea": 142,
-   "plotArea": 318,
+   "plotArea": null,
    "street": null,
    "number": null,
    "postcode": "8200",
    "locality": "Sint-Andries",
    "lat": null,
    "lon": null,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/7a31043d-f90f-494c-b302-bda8cc474a0b/736x736/1b88e5b77410f9cdabb91c5d2587a570.jpg",
+   "photo": "https://api-image.immovlan.be/v1/property/RBX56052/thumbnail-webp/Medium?h=280",
    "epc": "D",
    "price": 75000,
-   "agencies": [
-    "Immo2life"
-   ],
+   "agencies": [],
    "status": null,
    "flags": [
     "Lijfrente"
@@ -575,7 +570,7 @@
   {
    "id": "immoweb-22028838",
    "firstSeen": "2026-11-30T17:07:12.427Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -608,7 +603,7 @@
      "description": "ALLEENSTAANDE WONING MET 4 SLAAPKAMERS, GARAGE EN VEEL PO...",
      "firstSeen": "2026-11-30T17:07:12.427Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBX54303": {
      "source": "immovlan",
@@ -633,27 +628,25 @@
      "publicSale": false,
      "description": "Op zoek naar een gezinswoning die je volledig naar eigen smaak kan inrichten? Deze alleenstaande woning geniet van een gunstige ligging met winkels, openbaar vervoer en belangrijke invalswegen in de nabije omgeving. Via de inkomhal bereiken we de lichtrijke leefruimte met plaats voor een ruime zit- en eethoek. Aansluitend bevindt zich de ruime keuken. Verder beschikt het gelijkvloers over een praktische berging, ingang naar droge kelder, een wasplaats, een afzonderlijk toilet en een badkamer met ligbad en wastafel.Op de eerste verdieping geeft de nachthal toegang tot 4 slaapkamers en een bergi",
      "firstSeen": "2026-12-01T07:48:03.553Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "ALLEENSTAANDE WONING MET 4 SLAAPKAMERS, GARAGE EN VEEL PO...",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 4,
    "livingArea": 177,
-   "plotArea": 539,
-   "street": "Boudewijn Hapkenstraat",
-   "number": "8",
+   "plotArea": null,
+   "street": null,
+   "number": null,
    "postcode": "8210",
    "locality": "Zedelgem",
-   "lat": 51.108922,
-   "lon": 3.1471624,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/d53c6223-01a0-41b7-bb6e-d1db70785870/736x736/c6adb71444f8d6a7c7811675052935df.jpg",
+   "lat": null,
+   "lon": null,
+   "photo": "https://api-image.immovlan.be/v1/property/RBX54303/thumbnail-webp/Medium?h=280",
    "epc": "E",
    "price": 275000,
-   "agencies": [
-    "PANORAMA Brugge"
-   ],
+   "agencies": [],
    "status": null,
    "flags": []
   },
@@ -661,7 +654,7 @@
    "id": "immoweb-22027138",
    "firstSeen": "2026-11-30T17:07:12.427Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-30T17:07:12.427Z",
@@ -693,7 +686,7 @@
      "description": "CHARMANT HUIS MET 3 SLAAPKAMERS & EPC D",
      "firstSeen": "2026-11-30T17:07:12.427Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "CHARMANT HUIS MET 3 SLAAPKAMERS & EPC D",
@@ -719,7 +712,7 @@
   {
    "id": "immoweb-22026505",
    "firstSeen": "2026-11-29T14:23:35.209Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -752,7 +745,7 @@
      "description": "Recente, lichtrijke woning met zeer ruime garage!",
      "firstSeen": "2026-11-29T14:23:35.209Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "kantoren:3b7117c5-4524989": {
      "source": "kantoren",
@@ -777,26 +770,25 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-29T14:23:35.209Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Recente, lichtrijke woning met zeer ruime garage!",
-   "type": "HOUSE",
+   "title": "Huis",
+   "type": "Huis",
    "bedrooms": 2,
-   "livingArea": 150,
-   "plotArea": 136,
+   "livingArea": null,
+   "plotArea": null,
    "street": "Eernegemsestraat",
    "number": "107",
    "postcode": "8210",
    "locality": "Zedelgem",
-   "lat": 51.1201793,
-   "lon": 3.0822091,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/b1bee496-3425-4d53-86b2-691f210ec537/736x736/24a50aaf34273e058a70264ee7f6ca46.jpg",
-   "epc": "B",
+   "lat": null,
+   "lon": null,
+   "photo": "https://files.zabun.be/upload/4538/images/8329eb449d8ae67a582b55597cec5e71060dca72ca2178ae11ef6e55d566ee75.jpg",
+   "epc": null,
    "price": 275000,
    "agencies": [
-    "Immo Gryson Torhout",
     "Immo Gryson"
    ],
    "status": null,
@@ -805,7 +797,7 @@
   {
    "id": "residentie-8644690",
    "firstSeen": "2026-11-28T21:48:33.710Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -837,7 +829,7 @@
      "publicSale": false,
      "description": "nieuwbouw project",
      "firstSeen": "2026-11-28T21:48:33.710Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     },
     "residentie:8644686": {
@@ -863,7 +855,7 @@
      "publicSale": false,
      "description": "nieuwbouw project",
      "firstSeen": "2026-11-28T21:48:33.710Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
@@ -893,7 +885,7 @@
    "id": "immoweb-22023155",
    "firstSeen": "2026-11-27T15:17:21.672Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-27T15:17:21.672Z",
@@ -925,7 +917,7 @@
      "description": "Woning met twee slaapkamers en tuin te koop in Sint-Michiels",
      "firstSeen": "2026-11-27T15:17:21.672Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Woning met twee slaapkamers en tuin te koop in Sint-Michiels",
@@ -1010,7 +1002,7 @@
   {
    "id": "immoweb-22013085",
    "firstSeen": "2026-11-24T02:57:20.387Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -1043,7 +1035,7 @@
      "description": "Te renoveren gezinswoning met zuidtuin, veranda en garage i",
      "firstSeen": "2026-11-24T02:57:20.387Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBX48697": {
      "source": "immovlan",
@@ -1068,7 +1060,7 @@
      "publicSale": false,
      "description": "In een kindvriendelijke woonwijk aan het Kaproenenhof in Brugge ligt deze te renoveren rijwoning met drie slaapkamers, een ruime veranda en een zuidgerichte tuin. De woning staat op een perceel van circa 183 m² en biedt ruimte om ze naar eigen smaak te vernieuwen. Op het gelijkvloers kom je binnen via de inkomhal met apart toilet. Verder zijn er een leefruimte, een aparte keuken en een ruime veranda die in 2018 werd vernieuwd. Dankzij de grote ramen geniet je er van veel daglicht en zicht op de tuin. De woning beschikt ook over een inpandige garage met bergruimte en een oprit. Op de eerste ver",
      "firstSeen": "2026-11-24T02:57:20.387Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     },
     "kantoren:2580006c-9116088": {
@@ -1094,22 +1086,22 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-24T02:57:20.387Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Te renoveren gezinswoning met zuidtuin, veranda en garage i",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 3,
    "livingArea": 152,
-   "plotArea": 183,
+   "plotArea": null,
    "street": "Kaproenenhof",
    "number": "35",
    "postcode": "8200",
    "locality": "Sint-Andries",
-   "lat": 51.1747689,
-   "lon": 3.214474,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/46549ee6-6d98-43ee-8eeb-e2dd9dc37fec/736x736/98a269a7d9f7f7549169f98dadb4833b.jpg",
+   "lat": null,
+   "lon": null,
+   "photo": "https://api-image.immovlan.be/v1/property/RBX48697/thumbnail-webp/Medium?h=280",
    "epc": "F",
    "price": 275000,
    "agencies": [
@@ -1123,7 +1115,7 @@
   {
    "id": "immoweb-22013028",
    "firstSeen": "2026-11-24T02:57:20.387Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -1156,7 +1148,7 @@
      "description": "Ruime, lichtrijke gezinswoning (4 slpks) met tuin + 2x ga...",
      "firstSeen": "2026-11-24T02:57:20.387Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "kantoren:3b7117c5-4521345": {
      "source": "kantoren",
@@ -1181,26 +1173,25 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-24T02:57:20.387Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Ruime, lichtrijke gezinswoning (4 slpks) met tuin + 2x ga...",
-   "type": "HOUSE",
+   "title": "Huis",
+   "type": "Huis",
    "bedrooms": 4,
-   "livingArea": 205,
-   "plotArea": 468,
+   "livingArea": null,
+   "plotArea": null,
    "street": "P. Benoitstraat",
    "number": "10",
    "postcode": "8211",
    "locality": "Aartrijke",
-   "lat": 51.1160815,
-   "lon": 3.0899797,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/5e1bba4f-98a8-4740-8ba4-88279fae6879/736x736/47abe9a8ba17543b0f4b3a82e65358da.jpg",
-   "epc": "C",
+   "lat": null,
+   "lon": null,
+   "photo": "https://files.zabun.be/upload/4538/images/a8f10bac3642877eb47e7020353146431c983addfbfd61f9d4c27f53ad1518e9.jpg",
+   "epc": null,
    "price": 269000,
    "agencies": [
-    "Immo Gryson Torhout",
     "Immo Gryson"
    ],
    "status": "option",
@@ -1269,7 +1260,7 @@
    "id": "immoweb-22008900",
    "firstSeen": "2026-11-22T01:26:12.336Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-22T01:26:12.336Z",
@@ -1327,7 +1318,7 @@
      "description": "Ruime gezinswoning met tuin en garage in Sint-Michiels",
      "firstSeen": "2026-12-11T01:43:04.760Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Ruime gezinswoning met tuin en garage in Sint-Michiels",
@@ -1341,7 +1332,7 @@
    "locality": "Sint-Michiels",
    "lat": 51.1773704,
    "lon": 3.2178266,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/83b28ab0-57fb-4469-9bab-92e98380710b/736x736/558ba6cdbc89f0f549e59f4e5c71a69c.jpg",
+   "photo": "https://media-resize.immowebstatic.be/classifieds/58198a98-d728-4372-8b00-19d8163d0307/736x736/558ba6cdbc89f0f549e59f4e5c71a69c.jpg",
    "epc": "F",
    "price": 323000,
    "agencies": [
@@ -1354,7 +1345,7 @@
    "id": "immoweb-22008471",
    "firstSeen": "2026-11-21T13:34:28.112Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-21T13:34:28.112Z",
@@ -1412,24 +1403,25 @@
      "description": "Gezinswoning met garage te Aartrijke",
      "firstSeen": "2026-11-23T16:10:29.503Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
-   "title": "Gezinswoning met garage te Aartrijke",
+   "title": "Bel-étage met garage en terras in centrum Aartrijke",
    "type": "TOWN_HOUSE",
    "bedrooms": 2,
    "livingArea": 175,
-   "plotArea": 90,
+   "plotArea": 33,
    "street": "Aartrijksestraat",
    "number": "66",
    "postcode": "8211",
    "locality": "Aartrijke",
-   "lat": 51.11568219999999,
-   "lon": 3.0906496,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/7dfb9542-5d0e-4094-b326-6a27dca69634/736x736/0aa41c8911d07d11beab6e4b532fbd4b.jpg",
+   "lat": 51.105451,
+   "lon": 3.0970421,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/9d58a914-de0b-438d-996f-fd44296dec73/736x736/8dd9d653b55e3dc73b406587082f7484.jpg",
    "epc": "D",
    "price": 189000,
    "agencies": [
+    "Depauw Vastgoed",
     "acasa"
    ],
    "status": "option",
@@ -1438,7 +1430,7 @@
   {
    "id": "immoweb-22005354",
    "firstSeen": "2026-11-20T14:08:53.786Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -1471,7 +1463,7 @@
      "description": "Te renoveren woning met 3 slaapkamers te Brugge (Sint-And...",
      "firstSeen": "2026-11-20T14:08:53.786Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBX43637": {
      "source": "immovlan",
@@ -1496,7 +1488,7 @@
      "publicSale": false,
      "description": "Deze te renoveren woning is gelegen op een mooi perceel van 496 m², in het hartje van Sint-Andries. Dankzij de centrale ligging bevinden winkels, openbaar vervoer, de autosnelweg en diverse recreatiemogelijkheden zich op korte afstand.De woning heeft indeling als volgt: inkomhal, ruime woonkamer, afzonderlijke eetplaats, keuken, veranda en een praktische berging. Op de eerste verdieping: nachthal, drie volwaardige slaapkamers en badkamer. Bovendien biedt de ruime zolder de mogelijkheid om een vierde slaapkamer te creëren.Een absolute troef van deze woning is de diepe, groene tuin die tal van m",
      "firstSeen": "2026-11-20T21:52:47.129Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     },
     "kantoren:2580006c-9117406": {
@@ -1522,26 +1514,25 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-25T15:47:14.767Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Te renoveren woning met 3 slaapkamers te Brugge (Sint-And...",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 3,
    "livingArea": 235,
-   "plotArea": 496,
-   "street": "Koude-Keukenstraat",
-   "number": "12",
+   "plotArea": null,
+   "street": "Stokveldewijk",
+   "number": "92",
    "postcode": "8200",
    "locality": "Sint-Andries",
-   "lat": 51.1988335,
-   "lon": 3.1831339,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/aeb9020f-3737-4ef6-9cb0-58126fd602f5/736x736/1739f97a56fadda2e26233431a5b77b3.jpg",
+   "lat": null,
+   "lon": null,
+   "photo": "https://api-image.immovlan.be/v1/property/RBX43637/thumbnail-webp/Medium?h=280",
    "epc": "F",
    "price": 299000,
    "agencies": [
-    "PANORAMA Brugge",
     "Puur Vastgoed"
    ],
    "status": null,
@@ -1553,7 +1544,7 @@
    "id": "immoweb-22002833",
    "firstSeen": "2026-11-19T14:31:41.887Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-19T14:31:41.887Z",
@@ -1585,7 +1576,7 @@
      "description": "Multifunctioneel pand met tal van mogelijkheden in het cent",
      "firstSeen": "2026-11-19T14:31:41.887Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Multifunctioneel pand met tal van mogelijkheden in het cent",
@@ -1612,7 +1603,7 @@
    "id": "immoweb-21997517",
    "firstSeen": "2026-11-17T22:59:46.704Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-17T22:59:46.704Z",
@@ -1644,7 +1635,7 @@
      "description": "Gezellige en instapklare woning met grote zuidgerichte tuin",
      "firstSeen": "2026-11-17T22:59:46.704Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Gezellige en instapklare woning met grote zuidgerichte tuin",
@@ -1671,7 +1662,7 @@
    "id": "immoweb-21997425",
    "firstSeen": "2026-11-17T22:59:46.704Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-17T22:59:46.704Z",
@@ -1703,7 +1694,7 @@
      "description": "je eigen vakantie plek aan het water in Jabbeke",
      "firstSeen": "2026-11-17T22:59:46.704Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "je eigen vakantie plek aan het water in Jabbeke",
@@ -1730,7 +1721,7 @@
    "id": "immoweb-21996190",
    "firstSeen": "2026-11-17T14:40:15.396Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-17T14:40:15.396Z",
@@ -1788,7 +1779,7 @@
      "description": "Uniek project op een boogscheut van het stadscentrum",
      "firstSeen": "2026-11-23T16:10:29.503Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Uniek project op een boogscheut van het stadscentrum",
@@ -1802,7 +1793,7 @@
    "locality": "Sint-Michiels",
    "lat": 51.1887485,
    "lon": 3.2217977,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/eedc5321-b213-43fa-8098-dbd42195a94a/736x736/4d97f961f91422d85bbc2e937848c2ef.jpg",
+   "photo": "https://media-resize.immowebstatic.be/classifieds/ba3e73d3-0206-4723-a8d6-4d8e0e42dbd8/736x736/4d97f961f91422d85bbc2e937848c2ef.jpg",
    "epc": "F",
    "price": 225000,
    "agencies": [
@@ -2047,7 +2038,7 @@
   {
    "id": "immoweb-21985684",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -2105,7 +2096,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
@@ -2134,7 +2125,7 @@
    "id": "immoweb-21985432",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -2166,7 +2157,7 @@
      "description": "Ruime hoekwoning met 4 slpks op rustige ligging te St-Andri",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immoweb:21983139": {
      "source": "immoweb",
@@ -2218,7 +2209,7 @@
      "description": "Halfopen te Sint-Andries",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immoweb:22012086": {
      "source": "immoweb",
@@ -2244,7 +2235,7 @@
      "description": "Ruime gezinswoning op topligging in Sint-Andries",
      "firstSeen": "2026-11-23T16:10:29.503Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immoweb:22016142": {
      "source": "immoweb",
@@ -2270,7 +2261,7 @@
      "description": "Charmante gezinswoning met tal van mogelijkheden",
      "firstSeen": "2026-11-25T00:53:22.218Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Ruime hoekwoning met 4 slpks op rustige ligging te St-Andri",
@@ -2289,8 +2280,8 @@
    "price": 349000,
    "agencies": [
     "Residentie Vastgoed Brugge",
-    "Surbuilt",
     "Vastgoed Vandille",
+    "Surbuilt",
     "Waeyler"
    ],
    "status": "option",
@@ -2300,7 +2291,7 @@
   {
    "id": "immoweb-21762638",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -2333,7 +2324,7 @@
      "description": "Te renoveren woning in centrum Varsenare",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "kantoren:6d5bae6d-4426777": {
      "source": "kantoren",
@@ -2358,38 +2349,36 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Te renoveren woning in centrum Varsenare",
-   "type": "HOUSE",
+   "title": "Huis",
+   "type": "Huis",
    "bedrooms": 4,
-   "livingArea": 200,
-   "plotArea": 275,
+   "livingArea": null,
+   "plotArea": null,
    "street": "Oude Dorpsweg",
    "number": "62",
    "postcode": "8490",
    "locality": "Varsenare",
-   "lat": 51.1898481,
-   "lon": 3.1430078,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/a6071e71-6c2d-4828-a422-278bccf4c6c5/736x736/b9fc02046c2d73336429eb9ddf820a42.jpg",
-   "epc": "F",
+   "lat": null,
+   "lon": null,
+   "photo": "https://files.zabun.be/upload/3589/images/3ace4edbb44cf017dd1e9f418fa10c67616652bcdf12dee9a041de1899c576c0.jpg",
+   "epc": null,
    "price": 199000,
    "agencies": [
     "Stijn De Smet Vastgoed"
    ],
    "status": "option",
-   "flags": [
-    "Renovatie"
-   ],
+   "flags": [],
    "seed": true
   },
   {
    "id": "immoweb-21984565",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -2421,7 +2410,7 @@
      "description": "Halfopen woning met oprit en garage gelegen te Zedelgem",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Halfopen woning met oprit en garage gelegen te Zedelgem",
@@ -2600,7 +2589,7 @@
   {
    "id": "immoweb-21982550",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -2715,7 +2704,7 @@
      "description": "Interessant opbrengsteigendom bestaande uit twee appartemen",
      "firstSeen": "2026-12-02T05:55:29.014Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "kantoren:f51b673b-9122967": {
      "source": "kantoren",
@@ -2740,7 +2729,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-12-02T05:55:29.014Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     },
     "immoweb:22035903": {
@@ -2767,7 +2756,7 @@
      "description": "Eigendom met tal van mogelijkheden te Sint-Andries",
      "firstSeen": "2026-12-03T07:50:15.920Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immoweb:22058976": {
      "source": "immoweb",
@@ -2819,7 +2808,7 @@
      "description": "Leuke woning met kleine garage te Sint-Andries (Brugge)",
      "firstSeen": "2026-12-11T22:06:56.827Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immoweb:22059802": {
      "source": "immoweb",
@@ -2845,28 +2834,25 @@
      "description": "Goed gelegen woning met tal van mogelijkheden,",
      "firstSeen": "2026-12-11T22:06:56.827Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
-   "title": "Interessant opbrengsteigendom bestaande uit twee appartemen",
-   "type": "HOUSE",
+   "title": "Woning",
+   "type": "Woning",
    "bedrooms": 3,
-   "livingArea": 231,
-   "plotArea": 148,
+   "livingArea": null,
+   "plotArea": null,
    "street": "Sint-Sebastiaansstraat",
    "number": "16",
    "postcode": "8200",
-   "locality": "Sint-Andries",
-   "lat": 51.20050999999999,
-   "lon": 3.2029126,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/211572cd-f1f9-43a2-b6da-c07517a5f6ee/736x736/e1fec12a34614b70c3d87dd31d8c88d3.jpg",
-   "epc": "F",
+   "locality": "Sint-Andries/Sint-Michiels",
+   "lat": null,
+   "lon": null,
+   "photo": "https://skarabeemediaweblink.cdn.360.zabun.be/Public/FileStore.ashx?reference=058240143179076167103246227203082022043115125073&noError=true",
+   "epc": null,
    "price": 348000,
    "agencies": [
-    "Vastgoed Sinnaeve",
-    "Hyboma",
-    "Willem Cauwels Real Estate",
-    "Bricx"
+    "Vastgoed Sinnaeve"
    ],
    "status": null,
    "flags": [],
@@ -2876,7 +2862,7 @@
    "id": "immoweb-21982547",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -2960,10 +2946,10 @@
      "description": "Charmante woning in hartje Aartrijke met 3 slaapkamers",
      "firstSeen": "2026-12-02T05:55:29.014Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
-   "title": "Charmante woning in hartje Aartrijke met 3 slaapkamers",
+   "title": "Charmante woning in hartje Aartrijke met 4 slaapkamers",
    "type": "HOUSE",
    "bedrooms": 3,
    "livingArea": 213,
@@ -2974,8 +2960,8 @@
    "locality": "Aartrijke",
    "lat": 51.11929259999999,
    "lon": 3.093567,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/cf750195-f8df-474a-b1b9-740e8f2948ad/736x736/3a81706dca7c53bd1c1a1bbf99604e16.jpg",
-   "epc": "D",
+   "photo": "https://media-resize.immowebstatic.be/classifieds/d7fc9cd5-7d98-474f-b6b2-8c76d7fa81a2/736x736/c33626b999caeb6e36252b5fd2e2d765.jpg",
+   "epc": "E",
    "price": 250000,
    "agencies": [
     "VICUS"
@@ -2988,7 +2974,7 @@
    "id": "immoweb-21977834",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -3046,7 +3032,7 @@
      "description": "Huis met 4 slaapkamers op toplocatie",
      "firstSeen": "2026-12-04T23:21:02.472Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Huis met 4 slaapkamers op toplocatie",
@@ -3060,7 +3046,7 @@
    "locality": "Varsenare",
    "lat": 51.1914319,
    "lon": 3.1460097,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/e775533f-4b54-43ba-a210-1aa3e4fd666f/736x736/353868eeb385e6758aa15951bc60d27a.jpg",
+   "photo": "https://media-resize.immowebstatic.be/classifieds/2ff8f3d7-57ff-427e-a211-61ce12c6b9d4/736x736/353868eeb385e6758aa15951bc60d27a.jpg",
    "epc": "F",
    "price": 299000,
    "agencies": [
@@ -3074,7 +3060,7 @@
    "id": "immoweb-21981611",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -3106,7 +3092,7 @@
      "description": "Volledig te renoveren woning met 3 slaapkamers en tal van m",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Volledig te renoveren woning met 3 slaapkamers en tal van m",
@@ -3135,7 +3121,7 @@
   {
    "id": "immoweb-21981578",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -3168,7 +3154,7 @@
      "description": "Te renoveren halfopen bebouwing met 3 slaapkamers",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immoweb:21981577": {
      "source": "immoweb",
@@ -3194,7 +3180,7 @@
      "description": "Te renoveren halfopen bebouwing met 3 slaapkamers",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immoweb:21851344": {
      "source": "immoweb",
@@ -3220,7 +3206,7 @@
      "description": "Karaktervolle halfopen woning met 3 slaapkamers en garage...",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBV95525": {
      "source": "immovlan",
@@ -3245,7 +3231,7 @@
      "publicSale": false,
      "description": "Deze stevige halfopen bebouwing is gelegen in de gegeerde wijk Fort Zevenbergen te Sint-Andries en biedt heel wat potentieel voor wie op zoek is naar ruimte, een solide constructie en een uitstekende ligging. De woning dient gerenoveerd/opgefrist te worden, maar beschikt over mooie volumes en een aangename indeling. VANAF-PRIJS Indeling gelijkvloers: inkomhal, lichtrijke woonkamer met eetplaats, afzonderlijke ingerichte keuken, praktische berging/wasplaats en kelder. Buiten geniet u van een tuin met terras, oprit en een garage achteraan het perceel. Op de eerste verdieping bevinden zich 3 volw",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     },
     "kantoren:2580006c-9074029": {
@@ -3298,7 +3284,7 @@
      "description": "Halfopen woning met 3 slaapkamers, garage en tuin in Sint-M",
      "firstSeen": "2026-11-25T15:47:14.767Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBX49855": {
      "source": "immovlan",
@@ -3323,41 +3309,34 @@
      "publicSale": false,
      "description": "Deze halfopen bel-etagewoning in de Stokveldewijk heeft een degelijke basis, een praktische indeling en vooral nog ruimte voor een eigen verhaal. Met drie slaapkamers, een garage en een aangename tuin is dit een woning die zich vlot laat aanpassen aan een nieuwe generatie bewoners. Op het gelijkvloers bevindt zich een ruime garage met aansluitende berging - die ook kan omgeturnd worden tot bureau / hobbyruimte /de slaapkamer - en rechtstreekse toegang tot de tuin. Handig voor fietsen, voorraad, hobby’s of gewoon alles wat je liever niet in de woonkamer ziet staan. Een verdieping hoger ligt de ",
      "firstSeen": "2026-11-25T15:47:14.767Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Te renoveren halfopen bebouwing met 3 slaapkamers",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 3,
    "livingArea": 128,
-   "plotArea": 0,
-   "street": "Fort Zevenbergen",
-   "number": "43",
+   "plotArea": null,
+   "street": null,
+   "number": null,
    "postcode": "8200",
    "locality": "Sint-Andries",
-   "lat": 51.1909308,
-   "lon": 3.1927586,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/181ead6e-9787-4f86-921c-c677e0c648ec/736x736/9ad9ca897f6977e87ee25622aff3ca8b.jpg",
+   "lat": null,
+   "lon": null,
+   "photo": "https://api-image.immovlan.be/v1/property/RBV95525/thumbnail-webp/Medium?h=280",
    "epc": "E",
    "price": 299000,
-   "agencies": [
-    "CENTURY 21 Immo New Cnoc",
-    "Century 21 New Bruges",
-    "Morpho Vastgoed",
-    "Puur Vastgoed"
-   ],
+   "agencies": [],
    "status": null,
-   "flags": [
-    "Renovatie"
-   ],
+   "flags": [],
    "seed": true
   },
   {
    "id": "immoweb-21981326",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -3389,7 +3368,7 @@
      "description": "Centraal gelegen open bebouwing met tuinn parking en garage",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Centraal gelegen open bebouwing met tuinn parking en garage",
@@ -3416,7 +3395,7 @@
   {
    "id": "immoweb-21905175",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -3449,7 +3428,7 @@
      "description": "Vakantiewoning in het domein Klein Strand te Jabbeke",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immoweb:21976507": {
      "source": "immoweb",
@@ -3475,7 +3454,7 @@
      "description": "Prachtige chalet op uitstekende ligging binnen domein Kle...",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBX36764": {
      "source": "immovlan",
@@ -3500,28 +3479,25 @@
      "publicSale": false,
      "description": "Op het gekende recreatiedomein Klein Strand bevindt zich deze charmante alleenstaande vakantiewoning.Dankzij de rustige ligging en de vele faciliteiten in de directe omgeving vormt dit de ideale uitvalsbasis voor wie op zoek is naar een tweede verblijf of een interessante investering. Uw domicilie kan hier niet worden geplaatst.Het domein staat bekend om zijn unieke setting aan een recreatiemeer met strand en biedt tal van ontspanningsmogelijkheden. Bovendien geniet u hier van een vlotte verbinding naar zowel Brugge als de Belgische kust.Bij het binnenkomen geniet u meteen van een open en aang",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Vakantiewoning in het domein Klein Strand te Jabbeke",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 3,
    "livingArea": 120,
-   "plotArea": 196,
-   "street": "Varsenareweg",
-   "number": "29",
+   "plotArea": null,
+   "street": null,
+   "number": null,
    "postcode": "8490",
    "locality": "Jabbeke",
-   "lat": 51.1851972,
-   "lon": 3.1015759,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/f05f3c49-c345-49c4-b219-318c50d68fe0/736x736/1edde325240153b4dc0c27411297f1d5.jpg",
+   "lat": null,
+   "lon": null,
+   "photo": "https://api-image.immovlan.be/v1/property/RBX36764/thumbnail-webp/Medium?h=280",
    "epc": "D",
    "price": 129000,
-   "agencies": [
-    "PANORAMA Brugge",
-    "IMMOLIS COMM V."
-   ],
+   "agencies": [],
    "status": null,
    "flags": [
     "Geen domicilie?"
@@ -3532,7 +3508,7 @@
    "id": "immoweb-21979908",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -3564,7 +3540,7 @@
      "description": "Te renoveren woning met zuidwest gerichte tuin.",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Te renoveren woning met zuidwest gerichte tuin.",
@@ -3593,7 +3569,7 @@
   {
    "id": "immoweb-21976712",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -3626,7 +3602,7 @@
      "description": "Renovatiekans met zonnige tuin en achteruitgang",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBX35800": {
      "source": "immovlan",
@@ -3651,7 +3627,7 @@
      "publicSale": false,
      "description": "Geen afgewerkt verhaal, wel een goede basis om er zelf één van te maken. Deze rijwoning in de Zandstraat in Sint-Andries biedt 107 m² bewoonbare oppervlakte op een perceel van 233 m², met achteraan een diepe zuid gerichte tuin. Op het gelijkvloers volgen zithoek, eetkamer en keuken elkaar op, aangevuld met een wasruimte en badkamer. De hoge ramen zorgen voor aangenaam daglicht en geven de leefruimtes meer ruimtelijkheid dan je op het eerste gezicht zou verwachten. Op de verdieping bevinden zich twee slaapkamers. De deels ingerichte zolderruimte met dakraam biedt een relatief makkelijke mogelij",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     },
     "kantoren:2580006c-9103828": {
@@ -3677,31 +3653,29 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Renovatiekans met zonnige tuin en achteruitgang",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 2,
    "livingArea": 107,
-   "plotArea": 233,
+   "plotArea": null,
    "street": "Zandstraat",
    "number": "429",
    "postcode": "8200",
    "locality": "Sint-Andries",
-   "lat": 51.2005424,
-   "lon": 3.1825303,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/ee8a970c-eb6c-430f-be85-030c560a750e/736x736/a6a0e10da0f44d16ca371fe9c3ae673f.jpg",
+   "lat": null,
+   "lon": null,
+   "photo": "https://api-image.immovlan.be/v1/property/RBX35800/thumbnail-webp/Medium?h=280",
    "epc": "D",
    "price": 280000,
    "agencies": [
     "Puur Vastgoed"
    ],
    "status": null,
-   "flags": [
-    "Renovatie"
-   ],
+   "flags": [],
    "seed": true
   },
   {
@@ -3793,7 +3767,7 @@
   {
    "id": "immoweb-21976080",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -3826,7 +3800,7 @@
      "description": "Charmante woning met uitweg achteraan nabij het centrum",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immoweb:21911656": {
      "source": "immoweb",
@@ -3903,7 +3877,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-20T14:08:53.786Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     },
     "immoweb:22058552": {
@@ -3930,22 +3904,22 @@
      "description": "Charmante woning met uitweg achteraan nabij het centrum",
      "firstSeen": "2026-12-11T01:43:04.760Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
-   "title": "Charmante woning met uitweg achteraan nabij het centrum",
-   "type": "HOUSE",
+   "title": "Huis",
+   "type": "Huis",
    "bedrooms": 2,
    "livingArea": null,
-   "plotArea": 241,
+   "plotArea": null,
    "street": "Engelstraat",
    "number": "63",
    "postcode": "8211",
    "locality": "Aartrijke",
-   "lat": 51.1223823,
-   "lon": 3.092153,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/0535ed6d-ec68-41ff-ad6a-83fb5b545cf6/736x736/92686b7a4f24a9d0f1fe072e9dff56ae.jpg",
-   "epc": "B",
+   "lat": null,
+   "lon": null,
+   "photo": "https://files.zabun.be/upload/3589/images/e0d7b9e245cf102d896664a4f7c40ca6df17d0027e613f640d39b071931c8e80.jpg",
+   "epc": null,
    "price": 325000,
    "agencies": [
     "Stijn De Smet Vastgoed"
@@ -3957,7 +3931,7 @@
   {
    "id": "immoweb-21974221",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -3990,7 +3964,7 @@
      "description": "Instapklare woning met 3 slaapkamers en verrassend diepe, z",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "residentie:8640737": {
      "source": "residentie",
@@ -4015,12 +3989,12 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Instapklare woning met 3 slaapkamers en verrassend diepe, z",
-   "type": "HOUSE",
+   "title": "Woning",
+   "type": "woning",
    "bedrooms": 3,
    "livingArea": 172,
    "plotArea": 372,
@@ -4028,13 +4002,12 @@
    "number": "50",
    "postcode": "8460",
    "locality": "Oudenburg",
-   "lat": 51.17971730000001,
-   "lon": 3.0291112,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/4c71b3a4-db99-4b6d-b5ed-fe93e806b2ad/736x736/a45f93ef85d8c308f971af34e030d962.jpg",
-   "epc": "C",
+   "lat": 51.17968,
+   "lon": 3.02906,
+   "photo": "https://skarabeewebp.cdn.360.zabun.be/filestore/244190064249209030219111129089127162040146016185/medium/fallback",
+   "epc": null,
    "price": 339000,
    "agencies": [
-    "Residentie Vastgoed - Oudenburg",
     "Residentie Vastgoed"
    ],
    "status": null,
@@ -4044,7 +4017,7 @@
   {
    "id": "immoweb-21973598",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -4133,7 +4106,7 @@
      "description": "Te renoveren woning met garage en veel potentieel",
      "firstSeen": "2026-11-27T00:40:34.073Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBX50701": {
      "source": "immovlan",
@@ -4158,27 +4131,25 @@
      "publicSale": false,
      "description": "Op een absolute toplocatie in Sint-Michiels bevindt zich deze verrassend ruime, te renoveren gezinswoning. Hét grote pluspunt is het zon-georienteerde perceel van 322 m² met een zeldzame dubbele toegankelijkheid. Naast de hoofdinkom via de Rijselstraat beschikt de eigendom aan de achterzijde namelijk over een praktische uitweg met een afzonderlijke garage die rechtstreeks uitgeeft op de Tillegemstraat. Met een bruikbare vloeroppervlakte van ongeveer 198 m² biedt het pand een uitzonderlijk stevige basis en volop potentieel. Via de inkomhal op het gelijkvloers betreedt u de royale leefruimte. Aa",
      "firstSeen": "2026-11-27T00:40:34.073Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Te renoveren woning met garage en veel potentieel",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 4,
    "livingArea": 198,
-   "plotArea": 316,
-   "street": "Rijselstraat",
-   "number": "194",
+   "plotArea": null,
+   "street": null,
+   "number": null,
    "postcode": "8200",
    "locality": "Sint-Michiels",
-   "lat": 51.1843083,
-   "lon": 3.2096195,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/d287bbf7-bcac-43a4-bc1d-86f58ab27726/736x736/7f278417a44e3e07a60b5b384b18538d.jpg",
+   "lat": null,
+   "lon": null,
+   "photo": "https://api-image.immovlan.be/v1/property/RBX50701/thumbnail-webp/Medium?h=280",
    "epc": "F",
    "price": 279800,
-   "agencies": [
-    "Altro Vastgoed Brugge"
-   ],
+   "agencies": [],
    "status": null,
    "flags": [
     "Renovatie"
@@ -4188,7 +4159,7 @@
   {
    "id": "immoweb-21973154",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -4221,7 +4192,7 @@
      "description": "Instapklare stadswoning in centrum Oudenburg",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "residentie:7225846": {
      "source": "residentie",
@@ -4246,26 +4217,25 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Instapklare stadswoning in centrum Oudenburg",
-   "type": "HOUSE",
+   "title": "Woning",
+   "type": "woning",
    "bedrooms": 2,
    "livingArea": null,
    "plotArea": 56,
-   "street": "Sint-Pietersstraat",
+   "street": "Sint Pietersstraat",
    "number": "5",
    "postcode": "8460",
    "locality": "Oudenburg",
-   "lat": 51.1850719,
-   "lon": 3.0021361,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/7def7a43-bf6f-41a0-9898-8e65982bea80/736x736/e272204b48d9b8deb65ccb20311c04e7.jpg",
-   "epc": "D",
+   "lat": 51.18509,
+   "lon": 3.00214,
+   "photo": "https://skarabeewebp.cdn.360.zabun.be/filestore/177169167110083042053127088207112024093217168137/medium/fallback",
+   "epc": null,
    "price": 225000,
    "agencies": [
-    "Residentie Vastgoed - Oudenburg",
     "Residentie Vastgoed"
    ],
    "status": null,
@@ -4276,7 +4246,7 @@
    "id": "immoweb-21972759",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -4308,7 +4278,7 @@
      "description": "Warme alleenstaande woning met grote tuin in het hartje van",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Warme alleenstaande woning met grote tuin in het hartje van",
@@ -4336,7 +4306,7 @@
    "id": "immoweb-21970956",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -4368,7 +4338,7 @@
      "description": "Ruime woonst met veel potentieel!",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Ruime woonst met veel potentieel!",
@@ -4396,7 +4366,7 @@
    "id": "immoweb-21969976",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -4409,6 +4379,10 @@
     {
      "date": "2026-12-04T06:52:04.124Z",
      "price": 339450
+    },
+    {
+     "date": "2026-12-14T22:56:09.976Z",
+     "price": 335450
     }
    ],
    "ads": {
@@ -4514,7 +4488,7 @@
      "description": "Unieke kleine verkaveling te Zedelgem",
      "firstSeen": "2026-12-02T05:55:29.014Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immoweb:22038528": {
      "source": "immoweb",
@@ -4540,36 +4514,38 @@
      "description": "Energiezuinige gezinswoning met tuin en parkeerplaats!",
      "firstSeen": "2026-12-04T06:52:04.124Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Unieke kleine verkaveling te Zedelgem",
    "type": "HOUSE_GROUP",
    "bedrooms": 3,
-   "livingArea": null,
-   "plotArea": 174,
+   "livingArea": 232,
+   "plotArea": 157,
    "street": "Faliestraat",
    "number": "2",
    "postcode": "8210",
    "locality": "Zedelgem",
    "lat": 51.1415562,
    "lon": 3.1287174,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/f24e72ac-dba6-4ee6-a745-055246aeaf6d/736x736/10d85c3aebc07b2fb538683dd533c615.jpg",
-   "epc": null,
-   "price": 339450,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/c6c7174d-e402-4fa8-a865-ac9bca37d5ee/736x736/065e2dfaa694592c13a7275920155492.jpg",
+   "epc": "D",
+   "price": 335450,
    "agencies": [
     "Bouwbedrijf Pieter Blomme",
     "Transparant projects"
    ],
    "status": null,
-   "flags": [],
+   "flags": [
+    "Nieuwbouw"
+   ],
    "seed": true
   },
   {
    "id": "immoweb-21960615",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -4627,7 +4603,7 @@
      "description": "Te renoveren halfopen woning met veel potentieel",
      "firstSeen": "2026-11-20T14:08:53.786Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Te renoveren halfopen woning met veel potentieel",
@@ -4641,7 +4617,7 @@
    "locality": "Westkerke",
    "lat": 51.1624877,
    "lon": 3.010324,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/953281a7-e4a0-47ca-8986-2928e733a05a/736x736/439f27a9676137022d2c3fa9d6f4bf12.jpg",
+   "photo": "https://media-resize.immowebstatic.be/classifieds/551fb889-0bc6-486d-9303-e15733958a3b/736x736/81ff68d4c260d7c8c5769b2b7c5cae1d.jpg",
    "epc": "F",
    "price": 230000,
    "agencies": [
@@ -4657,7 +4633,7 @@
    "id": "immoweb-21968489",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -4689,7 +4665,7 @@
      "description": "Charmante te renoveren halfopen woning met garage en ruime t",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Charmante te renoveren halfopen woning met garage en ruime t",
@@ -4719,7 +4695,7 @@
    "id": "immoweb-21968466",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -4777,7 +4753,7 @@
      "description": "Centrale instapklare woning met tuin en garage in het centru",
      "firstSeen": "2026-11-18T14:16:26.702Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Centrale instapklare woning met tuin en garage in het centru",
@@ -4791,7 +4767,7 @@
    "locality": "Zedelgem",
    "lat": 51.14142469999999,
    "lon": 3.1376661,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/f7f9447f-f333-413b-a4c8-a0a63b92f61a/736x736/1bc66cb5eaff168892521ef3f71edafe.jpg",
+   "photo": "https://media-resize.immowebstatic.be/classifieds/832c1024-6d03-4ab1-8947-f6579aee3521/736x736/0ab83741fbf6d084488d2ddf54ba1e86.jpg",
    "epc": "B",
    "price": 325000,
    "agencies": [
@@ -4805,7 +4781,7 @@
    "id": "immoweb-21966863",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -4837,7 +4813,7 @@
      "description": "Leuke woning met bijhorende weide op 1800m2",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Leuke woning met bijhorende weide op 1800m2",
@@ -4865,7 +4841,7 @@
    "id": "immoweb-21963833",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -4897,7 +4873,7 @@
      "description": "Gelijkvloerse bungalow met 3 slaapkamers en open verzichten in Oudenburg Te Koop",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Gelijkvloerse bungalow met 3 slaapkamers en open verzichten in Oudenburg Te Koop",
@@ -4925,7 +4901,7 @@
    "id": "immoweb-21960798",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -4957,7 +4933,7 @@
      "description": "3-slaapkamerwoning met garage te Sint-Michiels",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "3-slaapkamerwoning met garage te Sint-Michiels",
@@ -4984,7 +4960,7 @@
   {
    "id": "immoweb-21960053",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -5073,7 +5049,7 @@
      "description": "Recente, lichtrijke woning met zeer ruime garage!",
      "firstSeen": "2026-11-27T00:40:34.073Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "kantoren:3b7117c5-4522802": {
      "source": "kantoren",
@@ -5098,26 +5074,25 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-27T00:40:34.073Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Recente, lichtrijke woning met zeer ruime garage!",
-   "type": "HOUSE",
+   "title": "Huis",
+   "type": "Huis",
    "bedrooms": 2,
-   "livingArea": 150,
-   "plotArea": 136,
+   "livingArea": null,
+   "plotArea": null,
    "street": "Eernegemsestraat",
    "number": "107",
    "postcode": "8211",
    "locality": "Aartrijke",
-   "lat": 51.1201793,
-   "lon": 3.0822091,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/45968279-7e30-4e2b-b4ed-0e47000d33fe/736x736/277e4c6c5b4d99519abacb22d10f2d15.jpg",
-   "epc": "B",
+   "lat": null,
+   "lon": null,
+   "photo": "https://files.zabun.be/upload/4538/images/ae12df9ae575c54f61642d422fb8f2e2a476e02a0247593c661b4bb13ace5631.jpg",
+   "epc": null,
    "price": 275000,
    "agencies": [
-    "Immo Gryson Torhout",
     "Immo Gryson"
    ],
    "status": null,
@@ -5187,7 +5162,7 @@
   {
    "id": "immoweb-21955625",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -5220,7 +5195,7 @@
      "description": "Handelswoning op topligging te Aartrijke",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "residentie:8640286": {
      "source": "residentie",
@@ -5245,26 +5220,25 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Handelswoning op topligging te Aartrijke",
-   "type": "HOUSE",
+   "title": "Woning",
+   "type": "woning",
    "bedrooms": 3,
    "livingArea": 269,
-   "plotArea": 0,
+   "plotArea": null,
    "street": "Brugsestraat",
    "number": "41",
    "postcode": "8211",
    "locality": "Aartrijke",
-   "lat": 51.11953579999999,
-   "lon": 3.0935311,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/4c56938f-49cf-45e5-9839-2f1a3011b2db/736x736/8854394a5c33ed5223151e1e1538a6fc.jpg",
-   "epc": "C",
+   "lat": 51.11954,
+   "lon": 3.09353,
+   "photo": "https://skarabeewebp.cdn.360.zabun.be/filestore/081227193195090115246012021129216144187013027236/medium/fallback",
+   "epc": null,
    "price": 285000,
    "agencies": [
-    "Residentie Vastgoed - Oudenburg",
     "Residentie Vastgoed"
    ],
    "status": null,
@@ -5335,7 +5309,7 @@
    "id": "immoweb-21952058",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [],
    "ads": {
     "immoweb:21952058": {
@@ -5362,7 +5336,7 @@
      "description": "8 nieuwe sociale koopwoningen in Westkerke - Oudenburg",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "8 nieuwe sociale koopwoningen in Westkerke - Oudenburg",
@@ -5390,7 +5364,7 @@
    "id": "immoweb-21950400",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -5422,7 +5396,7 @@
      "description": "Leuke woning met terras op enkele passen van de Smedenpoort!",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBX11044": {
      "source": "immovlan",
@@ -5454,12 +5428,12 @@
    "title": "Leuke woning met terras op enkele passen van de Smedenpoort!",
    "type": "HOUSE",
    "bedrooms": 3,
-   "livingArea": null,
+   "livingArea": 102,
    "plotArea": 80,
    "street": "Lange Vesting",
    "number": "22",
    "postcode": "8200",
-   "locality": "Sint-Andries/Sint-Michiels",
+   "locality": "Sint-Andries",
    "lat": 51.205462,
    "lon": 3.2106581,
    "photo": "https://media-resize.immowebstatic.be/classifieds/dca8c53c-fef6-4569-8b92-44377cc17dfe/736x736/6448eba6e570c3327a3f8e2a6e8d1de4.jpg",
@@ -5476,7 +5450,7 @@
    "id": "immoweb-21890446",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -5508,7 +5482,7 @@
      "description": "Woning met veel potentieel in fietsstraat in Sint-Michiels",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immoweb:21907671": {
      "source": "immoweb",
@@ -5534,7 +5508,7 @@
      "description": "Charmante woning op een gegeerde locatie in Sint-Michiels...",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Woning met veel potentieel in fietsstraat in Sint-Michiels",
@@ -5562,7 +5536,7 @@
   {
    "id": "immoweb-21948590",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -5595,7 +5569,7 @@
      "description": "Bijzondere loftwoning binnen KMO-omgeving",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immoweb:21876181": {
      "source": "immoweb",
@@ -5621,7 +5595,7 @@
      "description": "Bijzondere loftwoning binnen KMO-omgeving",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBX26225": {
      "source": "immovlan",
@@ -5646,7 +5620,7 @@
      "publicSale": false,
      "description": "Deze bijzondere loftwoning bevindt zich op een nieuwe bedrijfssite en geniet van een mooi open uitzicht over de velden. De woning is discreet gelegen in de site wordt volledig instapklaar afgewerkt en biedt alle hedendaags wooncomfort met aandacht voor energiezuinigheid. Dankzij het E-peil van 18, de warmtepomp, zonnepanelen en het ventilatiesysteem bent u verzekerd van een comfortabele en duurzame woning.De benedenverdieping is ingericht als volgt: inkomhall, gezellige open leefruimte met geïnstalleerde keuken; je ervaart een instant aangenaam gevoel van ruimte en natuurlijke lichtinval. Aans",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     },
     "immovlan:RBX03048": {
@@ -5672,27 +5646,25 @@
      "publicSale": false,
      "description": "Deze bijzondere loftwoning bevindt zich op een nieuwe bedrijfssite en geniet van een mooi open uitzicht over de velden. De woning is discreet gelegen in de site en wordt verkocht in de huidige, actueel afgewerkte staat (elektriciteit, bevloeringen, ...) aan de vermelde prijs. Er bestaat evenwel de mogelijkheid om de woning verder te laten afwerken mits meerprijs.De woning biedt alle hedendaags wooncomfort met aandacht voor energiezuinigheid. Dankzij het E-peil van 18, de warmtepomp, zonnepanelen en het ventilatiesysteem bent u verzekerd van een comfortabele en duurzame woning.De benedenverdiep",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Bijzondere loftwoning binnen KMO-omgeving",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 3,
    "livingArea": 192,
-   "plotArea": 0,
-   "street": "Brugsesteenweg",
-   "number": "67",
+   "plotArea": null,
+   "street": null,
+   "number": null,
    "postcode": "8460",
    "locality": "Oudenburg",
-   "lat": 51.1675145,
-   "lon": 3.025453,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/e40f64ad-f332-4e5c-9474-83ef8ee24748/736x736/527b4eaf64b0d0794a8e5db359f805eb.jpg",
+   "lat": null,
+   "lon": null,
+   "photo": "https://api-image.immovlan.be/v1/property/RBX26225/thumbnail-webp/Medium?h=280",
    "epc": null,
    "price": 230000,
-   "agencies": [
-    "PANORAMA Brugge"
-   ],
+   "agencies": [],
    "status": null,
    "flags": [],
    "seed": true
@@ -5700,7 +5672,7 @@
   {
    "id": "immoweb-21948112",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -5785,7 +5757,7 @@
      "description": "RECENT VERNIEUWDE 3 à 4-slaapkamerwoning met TUIN op 410m²",
      "firstSeen": "2026-12-04T06:52:04.124Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBX56136": {
      "source": "immovlan",
@@ -5810,27 +5782,25 @@
      "publicSale": false,
      "description": "SINT-MICHIELS - STARTPRIJS – RECENT VERNIEUWDE 3 à 4-slaapkamerwoning met TUIN op 410m² perceeloppervlakte. Enkele sterke woonelementen zijn o.a. de inkom, leefruimte, ingerichte keuken met ontbijthoek, berging/wasplaats, gelijkvloerse doucheruimte, slaapkamers, badkamer met ligbad en douche, tuin met terras,… GOEDGEKEURDE ELEKTRICITEIT, dubbele beglazing, CV op aardgas, geïsoleerd dak,… Huurmogelijkheid van een garage. Deze woning wordt u aangeboden met een startprijs. Qua inrichtingen en ligging, een garantie op COMFORTABEL WONEN. EPC 226 kWh/m² - label C. Sted. in aanvraag.",
      "firstSeen": "2026-12-04T06:52:04.124Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "RECENT VERNIEUWDE 3 à 4-slaapkamerwoning met TUIN op 410m²",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 4,
    "livingArea": 186,
-   "plotArea": 410,
-   "street": "Joseph Wautersstraat",
-   "number": "70",
+   "plotArea": null,
+   "street": null,
+   "number": null,
    "postcode": "8200",
    "locality": "Sint-Michiels",
-   "lat": 51.1929689,
-   "lon": 3.2006132,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/065d49b1-fb34-4226-93ac-38aea30a2350/736x736/381fefcaf492c711b7c878d560585f69.jpg",
-   "epc": "C",
+   "lat": null,
+   "lon": null,
+   "photo": "https://api-image.immovlan.be/v1/property/RBX56136/thumbnail-webp/Medium?h=280",
+   "epc": null,
    "price": 339000,
-   "agencies": [
-    "Bvba Vastgoed Loontjens & Lagast"
-   ],
+   "agencies": [],
    "status": null,
    "flags": [],
    "seed": true
@@ -5839,7 +5809,7 @@
    "id": "immoweb-21947330",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -5871,7 +5841,7 @@
      "description": "TE RENOVEREN BURGERWONING, Torhoutse Steenweg 350",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "TE RENOVEREN BURGERWONING, Torhoutse Steenweg 350",
@@ -5900,7 +5870,7 @@
   {
    "id": "immoweb-21943455",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -5933,7 +5903,7 @@
      "description": "Licht op te frissen rijwoning met 3 slaapkamers, zolder en",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "kantoren:f51b673b-9091440": {
      "source": "kantoren",
@@ -5958,23 +5928,23 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Licht op te frissen rijwoning met 3 slaapkamers, zolder en",
-   "type": "HOUSE",
+   "title": "Woning",
+   "type": "Woning",
    "bedrooms": 3,
-   "livingArea": 202,
-   "plotArea": 153,
+   "livingArea": null,
+   "plotArea": null,
    "street": "'t Groenhof",
    "number": "48",
    "postcode": "8210",
    "locality": "Zedelgem",
-   "lat": 51.1305415,
-   "lon": 3.1599727,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/f399c0e7-0485-482d-a23d-d822e13bc57f/736x736/1583bb620fdf662aa63b3eb048addb3b.jpg",
-   "epc": "F",
+   "lat": null,
+   "lon": null,
+   "photo": "https://skarabeemediaweblink.cdn.360.zabun.be/Public/FileStore.ashx?reference=172034174117249060021048005246131033194234142171&noError=true",
+   "epc": null,
    "price": 245000,
    "agencies": [
     "Vastgoed Sinnaeve"
@@ -5986,7 +5956,7 @@
   {
    "id": "immoweb-21588802",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -6019,7 +5989,7 @@
      "description": "HALFOPEN BEBOUWING MET OPEN ZICHT",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBV96932": {
      "source": "immovlan",
@@ -6044,27 +6014,25 @@
      "publicSale": false,
      "description": "Rustig gelegen halfopen bebouwing met prachtig zicht op de polders en een ruime tuin. Ideale ligging vlakbij het centrum van Oudenburg en Gistel, met vlotte verbinding richting Oostende. Scholen en winkels bevinden zich in de nabije omgeving. De woning dient gerenoveerd te worden, maar biedt heel wat potentieel. Op het gelijkvloers bevindt zich momenteel één slaapkamer, die ook perfect een andere invulling kan krijgen, zoals een bureau, hobbyruimte of extra leefruimte. Op de verdieping zijn er nog drie slaapkamers en een polyvalente ruimte aanwezig. Deze woning is ideaal voor wie wil genieten ",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "HALFOPEN BEBOUWING MET OPEN ZICHT",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 4,
    "livingArea": 155,
-   "plotArea": 484,
-   "street": "Noordstraat",
-   "number": "28",
+   "plotArea": null,
+   "street": null,
+   "number": null,
    "postcode": "8460",
    "locality": "Westkerke",
-   "lat": 51.1807222,
-   "lon": 2.9800722,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/3639733c-6560-4dde-ba2e-65b90470bd67/736x736/8508e791e2560349385222795af5c676.jpg",
+   "lat": null,
+   "lon": null,
+   "photo": "https://api-image.immovlan.be/v1/property/RBV96932/thumbnail-webp/Medium?h=280",
    "epc": "F",
    "price": 180000,
-   "agencies": [
-    "Agence Dermul"
-   ],
+   "agencies": [],
    "status": null,
    "flags": [],
    "seed": true
@@ -6132,7 +6100,7 @@
   {
    "id": "immoweb-21936897",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -6165,7 +6133,7 @@
      "description": "Te renoveren woonst, ook voor nieuwbouwproject in Zedelgem",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBX22491": {
      "source": "immovlan",
@@ -6190,27 +6158,25 @@
      "publicSale": false,
      "description": "Te renoveren pand op ruim perceel – ook ideaal voor nieuwbouwproject – centraal gelegen langs belangrijke verkeersas in Zedelgem Op zoek naar een strategisch gelegen eigendom met potentieel? Dit te renoveren pand op een royaal perceel biedt talloze mogelijkheden: grondige renovatie, herbestemming of ontwikkeling tot nieuwbouwproject (onder voorbehoud van vergunningen). U geniet hierbij van de 6% BTW regeling voor wederopbouw van woningen. Dankzij de ligging langs een belangrijke verkeersas in Zedelgem geniet u van maximale visibiliteit, vlotte bereikbaarheid en een sterke connectie met omligge",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Te renoveren woonst, ook voor nieuwbouwproject in Zedelgem",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 3,
    "livingArea": 114,
-   "plotArea": 1078,
-   "street": "Brugsestraat",
-   "number": "182",
+   "plotArea": null,
+   "street": null,
+   "number": null,
    "postcode": "8210",
    "locality": "Zedelgem",
-   "lat": 51.1254186,
-   "lon": 3.1310795,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/11325bfb-2ecb-4058-8240-11d7cc1c5787/736x736/f3df809483c19c9d12a6ae666a802e8e.jpg",
-   "epc": "F",
+   "lat": null,
+   "lon": null,
+   "photo": "https://api-image.immovlan.be/v1/property/RBX22491/thumbnail-webp/Medium?h=280",
+   "epc": "A",
    "price": 249000,
-   "agencies": [
-    "Albert Brugge"
-   ],
+   "agencies": [],
    "status": null,
    "flags": [
     "Renovatie",
@@ -6222,7 +6188,7 @@
    "id": "immoweb-21933371",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -6254,7 +6220,7 @@
      "description": "5.1% IRR - Halfopen woning met garage en tuin — verkoop op l",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "5.1% IRR - Halfopen woning met garage en tuin — verkoop op l",
@@ -6281,7 +6247,7 @@
   {
    "id": "immoweb-21664076",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -6366,7 +6332,7 @@
      "description": "Karaktervolle instapklare hoekwoning met inpandige garage e",
      "firstSeen": "2026-12-02T05:55:29.014Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "residentie:8648025": {
      "source": "residentie",
@@ -6391,12 +6357,12 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-12-02T05:55:29.014Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Karaktervolle instapklare hoekwoning met inpandige garage e",
-   "type": "HOUSE",
+   "title": "Woning",
+   "type": "woning",
    "bedrooms": 3,
    "livingArea": 203,
    "plotArea": 181,
@@ -6404,13 +6370,12 @@
    "number": "61",
    "postcode": "8460",
    "locality": "Oudenburg",
-   "lat": 51.1864461,
-   "lon": 2.9973629,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/f7dd566b-18ea-4ae4-8ef2-f5acd9443efc/736x736/c546760472516b518369eba77b7c033a.jpg",
-   "epc": "D",
+   "lat": 51.18659,
+   "lon": 2.99755,
+   "photo": "https://skarabeewebp.cdn.360.zabun.be/filestore/111152083235237240209182066163069038015229189212/medium/fallback",
+   "epc": null,
    "price": 349000,
    "agencies": [
-    "Residentie Vastgoed - Oudenburg",
     "Residentie Vastgoed"
    ],
    "status": null,
@@ -6541,7 +6506,7 @@
    "id": "immoweb-21906513",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -6629,24 +6594,25 @@
      "description": "BEZOEKMOMENT zaterdag 19/12 VAN 13.30u TOT 15u | Energiez...",
      "firstSeen": "2026-12-04T06:52:04.124Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
-   "title": "BEZOEKMOMENT zaterdag 19/12 VAN 13.30u TOT 15u | Energiez...",
+   "title": "Instapklare woning met 2 slaapkamers en babykamer op toplig",
    "type": "HOUSE",
    "bedrooms": 3,
    "livingArea": 112,
-   "plotArea": 0,
+   "plotArea": 45,
    "street": "Witte-Beerstraat",
    "number": "42",
    "postcode": "8200",
    "locality": "Sint-Andries",
    "lat": 51.2047904,
    "lon": 3.2073389,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/79c8d538-08e9-4a3b-971a-b593d2068a9c/736x736/49cf8b0db234da76c610a830c0c9952e.jpg",
+   "photo": "https://media-resize.immowebstatic.be/classifieds/0f8f1661-28f1-49df-b33f-79eaab679dc3/736x736/427af872e90f6a7b2717d2f133eba113.jpg",
    "epc": "B",
    "price": 299000,
    "agencies": [
+    "Bricx",
     "PERSPECTIEF VASTGOED"
    ],
    "status": null,
@@ -6656,7 +6622,7 @@
   {
    "id": "immoweb-21902242",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -6689,7 +6655,7 @@
      "description": "Woning met grote tuin",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "kantoren:89dac44b-4478853": {
      "source": "kantoren",
@@ -6714,23 +6680,23 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Woning met grote tuin",
-   "type": "HOUSE",
+   "title": "Huis",
+   "type": "Huis",
    "bedrooms": 3,
-   "livingArea": 123,
-   "plotArea": 821,
+   "livingArea": null,
+   "plotArea": null,
    "street": "Magerhillestraat",
    "number": "33",
    "postcode": "8210",
    "locality": "Zedelgem",
-   "lat": 51.1277521,
-   "lon": 3.1518951,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/b23b64ee-0656-4ef3-bf25-4882c68ca160/736x736/10872f0e1cb4ca1ab533a99f79b25d49.jpg",
-   "epc": "F",
+   "lat": null,
+   "lon": null,
+   "photo": "https://files.zabun.be/upload/3013/images/8b3678f113de7a8112e8286bfd2709dd5f58e213ff31e3faaf0a2640bfd29160.jpg",
+   "epc": null,
    "price": 299000,
    "agencies": [
     "Immo Stijn"
@@ -6742,7 +6708,7 @@
   {
    "id": "immoweb-21898264",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -6775,7 +6741,7 @@
      "description": "Alleenstaande statige woning met tuin te Veldegem",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "kantoren:f51b673b-9076126": {
      "source": "kantoren",
@@ -6800,23 +6766,23 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Alleenstaande statige woning met tuin te Veldegem",
-   "type": "HOUSE",
+   "title": "Woning",
+   "type": "Woning",
    "bedrooms": 4,
-   "livingArea": 244,
-   "plotArea": 1086,
+   "livingArea": null,
+   "plotArea": null,
    "street": "Leegveldstraat",
    "number": "4",
    "postcode": "8210",
    "locality": "Zedelgem",
-   "lat": 51.1134577,
-   "lon": 3.1506838,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/499a0614-f0e0-4f46-b9e4-71da8b17ac0a/736x736/8a79c3163afc38aafc5e7da70c8da5bb.jpg",
-   "epc": "D",
+   "lat": null,
+   "lon": null,
+   "photo": "https://skarabeemediaweblink.cdn.360.zabun.be/Public/FileStore.ashx?reference=092140130205071011111034047006014254029050155213&noError=true",
+   "epc": null,
    "price": 339000,
    "agencies": [
     "Vastgoed Sinnaeve"
@@ -6829,7 +6795,7 @@
    "id": "immoweb-21895582",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -6861,7 +6827,7 @@
      "description": "Instapklare woning met dubbele garage, 3 kamers en zongeric",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "residentie:8634963": {
      "source": "residentie",
@@ -6887,7 +6853,7 @@
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Instapklare woning met dubbele garage, 3 kamers en zongeric",
@@ -7207,7 +7173,7 @@
   {
    "id": "immoweb-21873878",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -7240,7 +7206,7 @@
      "description": "Rijwoning met 4 slaapkamers, zonnepanelen en batterij",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBX02074": {
      "source": "immovlan",
@@ -7265,7 +7231,7 @@
      "publicSale": false,
      "description": "Deze charmante rijwoning op een centrale ligging in Sint-Andries biedt een mooie combinatie van wooncomfort, een praktische indeling en potentieel. Met maar liefst 4 slaapkamers, een extra zolderruimte, zonnepanelen en een thuisbatterij is dit een interessante woning voor starters, gezinnen of handige kopers die de woning verder naar eigen smaak willen opfrissen. Op het gelijkvloers beschikt de woning over een open leefruimte met keuken, eetplaats en living. Daarnaast is er een badkamer met inloopdouche en dubbele lavabo. Achteraan bevindt zich een koer, ideaal als aangename buitenruimte. Op d",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     },
     "immovlan:RBW93342": {
@@ -7291,27 +7257,25 @@
      "publicSale": false,
      "description": "OOSTKAMP - STARTPRIJS – VLOT BEREIKBAAR woonhuis (4 slaapkamers, garage, parkeergelegenheid,…) met tal van mogelijkheden. TUIN met groot terras omgeven door veel groen. Dit geheel wordt u aangeboden met een startprijs. Tot. opp. 340m². Asbestveilig, goedgekeurde elektriciteit, alarmsysteem,… De bruikbare oppervlakte bedraagt 349m². De ligging nabij een belangrijke verkeersas heeft een BIJZONDER VLOTTE VERBINDING. VEEL POTENTIEEL. Bezoek, kom en ontdek. EPC label F. Vg/Gvkr/Wg/Gmo/Gvv",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Rijwoning met 4 slaapkamers, zonnepanelen en batterij",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 4,
    "livingArea": null,
-   "plotArea": 85,
-   "street": "Torhoutse Steenweg",
-   "number": "178",
+   "plotArea": null,
+   "street": null,
+   "number": null,
    "postcode": "8200",
    "locality": "Sint-Andries",
-   "lat": 51.1980695,
-   "lon": 3.2017399,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/3725b10f-db4d-40fa-b0da-5e42d5d3b72d/736x736/fd1955dc0d7be2c70689c3ce6e7556a5.jpg",
+   "lat": null,
+   "lon": null,
+   "photo": "https://api-image.immovlan.be/v1/property/RBX02074/thumbnail-webp/Medium?h=280",
    "epc": "C",
    "price": 249000,
-   "agencies": [
-    "Notariskantoor Denoo & Dewitte"
-   ],
+   "agencies": [],
    "status": null,
    "flags": [],
    "seed": true
@@ -7320,7 +7284,7 @@
    "id": "immoweb-21868615",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -7352,7 +7316,7 @@
      "description": "Instapklare gezinswoning met 3 slaapkamers, inpandige garage",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Instapklare gezinswoning met 3 slaapkamers, inpandige garage",
@@ -7379,7 +7343,7 @@
   {
    "id": "immoweb-21625399",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -7412,7 +7376,7 @@
      "description": "Woonhuis met mogelijkheid tot handelszaak te koop in het ce",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "residentie:8605101": {
      "source": "residentie",
@@ -7437,12 +7401,12 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Woonhuis met mogelijkheid tot handelszaak te koop in het ce",
-   "type": "HOUSE",
+   "title": "Woning",
+   "type": "woning",
    "bedrooms": 2,
    "livingArea": 173,
    "plotArea": 170,
@@ -7450,13 +7414,12 @@
    "number": "6",
    "postcode": "8460",
    "locality": "Oudenburg",
-   "lat": 51.1834614,
-   "lon": 3.0061364,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/8f0b4d99-6dda-47d9-9be4-65774a42abdc/736x736/bf07e8ba3d6c9f46179b6ff6fe81557d.jpg",
-   "epc": "D",
+   "lat": 51.18347,
+   "lon": 3.00614,
+   "photo": "https://skarabeewebp.cdn.360.zabun.be/filestore/101179217014002047054085085077057220083074122131/medium/fallback",
+   "epc": null,
    "price": 229000,
    "agencies": [
-    "Residentie Vastgoed - Oudenburg",
     "Residentie Vastgoed"
    ],
    "status": null,
@@ -7467,7 +7430,7 @@
    "id": "immoweb-21858590",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -7529,7 +7492,7 @@
      "description": "Rijwoning met 4 slaapkamers",
      "firstSeen": "2026-11-18T14:16:26.702Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Rijwoning met 4 slaapkamers",
@@ -7543,7 +7506,7 @@
    "locality": "Sint-Andries/Sint-Michiels",
    "lat": 51.1984731,
    "lon": 3.2032552,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/9330e0c9-af7a-44a2-a406-ee16e1f46214/736x736/216dbced94393b1f6169d3a47fbb035c.jpg",
+   "photo": "https://media-resize.immowebstatic.be/classifieds/7a1b1bcb-4274-4010-b6d8-f76ffdec909b/736x736/b1aecfb637201db854ef81bf7677c63f.jpg",
    "epc": "E",
    "price": 199000,
    "agencies": [
@@ -7557,7 +7520,7 @@
    "id": "immoweb-21847366",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -7589,7 +7552,7 @@
      "description": "VLOT BEREIKBAAR woonhuis",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "VLOT BEREIKBAAR woonhuis",
@@ -7616,7 +7579,7 @@
   {
    "id": "immoweb-21659286",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -7649,7 +7612,7 @@
      "description": "Kwaliteitsvolle nieuwbouwwoning met 3 slpk, garage en tuin",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "kantoren:6d5bae6d-4397603": {
      "source": "kantoren",
@@ -7674,38 +7637,36 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Kwaliteitsvolle nieuwbouwwoning met 3 slpk, garage en tuin",
-   "type": "HOUSE",
+   "title": "Huis",
+   "type": "Huis",
    "bedrooms": 3,
    "livingArea": null,
-   "plotArea": 220,
+   "plotArea": null,
    "street": "Sarkoheemstraat",
    "number": "1b",
    "postcode": "8490",
    "locality": "Zerkegem",
-   "lat": 51.1666648,
-   "lon": 3.0694246,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/d5535fc0-3f7b-4448-ab54-a77fa7f0ec26/736x736/46213ef17dcbc7ce86b900978301c8f4.jpg",
+   "lat": null,
+   "lon": null,
+   "photo": "https://files.zabun.be/upload/3589/images/34b6690fc9b42c6a88a32d9c331822814f2c66d607b9311a74499088b8871be3.jpg",
    "epc": null,
    "price": 329000,
    "agencies": [
     "Stijn De Smet Vastgoed"
    ],
    "status": "option",
-   "flags": [
-    "Nieuwbouw"
-   ],
+   "flags": [],
    "seed": true
   },
   {
    "id": "immoweb-21834490",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -7737,7 +7698,7 @@
      "description": "Bel-etage met 2 slaapkamers,  aangenaam dakterras en garage",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Bel-etage met 2 slaapkamers,  aangenaam dakterras en garage",
@@ -7824,7 +7785,7 @@
   {
    "id": "immoweb-21822964",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -7939,7 +7900,7 @@
      "description": "Comfortabele woning met 4 slaapkamers op een uitstekende li",
      "firstSeen": "2026-11-28T21:48:33.710Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "kantoren:2580006c-9120392": {
      "source": "kantoren",
@@ -7964,7 +7925,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-28T21:48:33.710Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     },
     "immovlan:RBX52744": {
@@ -7990,22 +7951,22 @@
      "publicSale": false,
      "description": "Dit huis met zijn charmante gevel is gelegen in een rustige en gegeerde buurt in Sint-Andries, op korte afstand van het centrum van Brugge. Dankzij de vlotte verbindingen, winkels, scholen en openbaar vervoer in de nabije omgeving geniet je hier van een uitstekende ligging. De beschermde gevel geeft de woning bovendien een karaktervolle uitstraling. De woning beschikt over een woonkamer, keuken en een volledig verharde tuin waar je de hele dag door zon hebt. Verder zijn er vier volwaardige slaapkamers en een vernieuwde badkamer. De woning werd de voorbije jaren grotendeels aangepakt. Zo werd r",
      "firstSeen": "2026-11-29T14:23:35.209Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Comfortabele woning met 4 slaapkamers op een uitstekende li",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 4,
    "livingArea": 129,
-   "plotArea": 127,
+   "plotArea": null,
    "street": "Riethuisstraat",
    "number": "15",
    "postcode": "8200",
    "locality": "Sint-Andries",
-   "lat": 51.1976559,
-   "lon": 3.2002546,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/53ffc895-4376-459f-ab83-1655b94b5e4b/736x736/a29699038c684a92dd01e86e8cbcfede.jpg",
+   "lat": null,
+   "lon": null,
+   "photo": "https://api-image.immovlan.be/v1/property/RBX52744/thumbnail-webp/Medium?h=280",
    "epc": "C",
    "price": 269000,
    "agencies": [
@@ -8019,7 +7980,7 @@
    "id": "immoweb-21817395",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -8051,7 +8012,7 @@
      "description": "Handelspand met woonst gelegen te Oudenburg",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Handelspand met woonst gelegen te Oudenburg",
@@ -8079,7 +8040,7 @@
    "id": "immoweb-21811319",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -8111,7 +8072,7 @@
      "description": "COMFORTABEL nabij centrum en station gelegen gesloten bebou",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "COMFORTABEL nabij centrum en station gelegen gesloten bebou",
@@ -8199,7 +8160,7 @@
    "id": "immoweb-21790821",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -8235,7 +8196,7 @@
      "description": "GEZELLIGE DORPSWONING MET TUIN",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immoweb:22024420": {
      "source": "immoweb",
@@ -8261,7 +8222,7 @@
      "description": "Ruime gezinswoning met 4 slaapkamers, tuin en loods in ce...",
      "firstSeen": "2026-11-27T15:17:21.672Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "GEZELLIGE DORPSWONING MET TUIN",
@@ -8350,7 +8311,7 @@
    "id": "immoweb-21781505",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -8382,7 +8343,7 @@
      "description": "Ruime gezinswoning met 4 slaapkamers en grote tuin in Sint-",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Ruime gezinswoning met 4 slaapkamers en grote tuin in Sint-",
@@ -8410,7 +8371,7 @@
    "id": "immoweb-21747757",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -8442,7 +8403,7 @@
      "description": "Goed gelegen te renoveren woonhuis (St Andries)",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Goed gelegen te renoveren woonhuis (St Andries)",
@@ -8472,7 +8433,7 @@
    "id": "immoweb-21776901",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -8504,7 +8465,7 @@
      "description": "Luxueus vakantieverblijf voor 5 personen te Jabbeke",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Luxueus vakantieverblijf voor 5 personen te Jabbeke",
@@ -8531,7 +8492,7 @@
   {
    "id": "immoweb-21768300",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -8564,7 +8525,7 @@
      "description": "RUIME gezinswoningen PAL in CENTRUM, met ACHTERWEGEL!!",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immoweb:21491175": {
      "source": "immoweb",
@@ -8590,7 +8551,7 @@
      "description": "VERRASSEND RUIME gezinswoningen PAL in CENTRUM, met ACHTE...",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immoweb:20743805": {
      "source": "immoweb",
@@ -8616,7 +8577,7 @@
      "description": "Nieuwbouw centrum Aartrijke",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "immovlan:RBW67971": {
      "source": "immovlan",
@@ -8641,7 +8602,7 @@
      "publicSale": false,
      "description": "Deze DEGELIJKE NIEUWBOUWWONINGEN bevinden zich PAL in het CENTRUM van AARTRIJKE, dit op gelegen op wandelafstand van basisschool, buurtwinkels en bushalte.Er worden 2 halfopen en 2 gesloten bebouwingen opgericht, een extra TROEF van deze woningen is, dat de achterliggende tuin telkens bereikbaar is via ACHTERWEGEL!Daarnaast wordt er HEEL wat AANDACHT besteedt aan ENERGIEZUINIGHEID door o.m. vloerverwarming op glvl en verdieping, alsook aanwezigheid zonnepanelen.De woningen omvatten op het gelijkvloerse een inkomhal, afzonderlijk toilet, lichtrijke woonkamer met open ingerichte keuken en bergin",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     },
     "immovlan:RBV69061": {
@@ -8667,28 +8628,25 @@
      "publicSale": false,
      "description": "Deze DEGELIJKE NIEUWBOUWWONINGEN bevinden zich PAL in het CENTRUM van AARTRIJKE, dit op gelegen op wandelafstand van basisschool, buurtwinkels en bushalte.Er worden 2 halfopen en 2 gesloten bebouwingen opgericht, een extra TROEF van deze woningen is, dat de achterliggende tuin telkens bereikbaar is via ACHTERWEGEL!Daarnaast wordt er HEEL wat AANDACHT besteedt aan ENERGIEZUINIGHEID door o.m. vloerverwarming op glvl en verdieping, alsook aanwezigheid zonnepanelen.De woningen omvatten op het gelijkvloerse een inkomhal, afzonderlijk toilet, lichtrijke woonkamer met open ingerichte keuken en bergin",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "RUIME gezinswoningen PAL in CENTRUM, met ACHTERWEGEL!!",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 3,
    "livingArea": null,
-   "plotArea": 237,
-   "street": "Schoolstraat",
-   "number": "21",
+   "plotArea": null,
+   "street": null,
+   "number": null,
    "postcode": "8211",
    "locality": "Aartrijke",
-   "lat": 51.1207716,
-   "lon": 3.0948692,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/ac333b21-a5bb-4d1c-b52a-1edacb7b158c/736x736/06da23cf39ecd6608617c09230dce11c.jpg",
-   "epc": "A",
+   "lat": null,
+   "lon": null,
+   "photo": "https://api-image.immovlan.be/v1/property/RBW67971/thumbnail-webp/Medium?h=280",
+   "epc": null,
    "price": 328000,
-   "agencies": [
-    "Meuleman Vastgoed",
-    "Bouwbedrijf Pieter Blomme"
-   ],
+   "agencies": [],
    "status": null,
    "flags": [
     "Nieuwbouw"
@@ -8698,7 +8656,7 @@
   {
    "id": "immoweb-21731020",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -8731,7 +8689,7 @@
      "description": "Ruime woning op een landelijke ligging in Zedelgem",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "residentie:8621807": {
      "source": "residentie",
@@ -8756,26 +8714,25 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Ruime woning op een landelijke ligging in Zedelgem",
-   "type": "HOUSE",
+   "title": "Woning",
+   "type": "woning",
    "bedrooms": 3,
    "livingArea": 160,
-   "plotArea": 2233,
+   "plotArea": 2,
    "street": "Kronestraat",
    "number": "39",
    "postcode": "8210",
    "locality": "Zedelgem",
-   "lat": 51.1441121,
-   "lon": 3.1247133,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/1262fd04-c5ed-42e3-9b4b-a92d9a87edc0/736x736/3b706f585b1fabcbe2ef5fdbf7c58566.jpg",
-   "epc": "F",
+   "lat": 51.14416,
+   "lon": 3.12481,
+   "photo": "https://skarabeewebp.cdn.360.zabun.be/filestore/035137139056028200021147190092241163035215016225/medium/fallback",
+   "epc": null,
    "price": 320000,
    "agencies": [
-    "Residentie Vastgoed - Oudenburg",
     "Residentie Vastgoed"
    ],
    "status": "option",
@@ -8785,7 +8742,7 @@
   {
    "id": "immoweb-21731015",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -8818,7 +8775,7 @@
      "description": "Instapklare rijwoning met garage op toplocatie in hartje Si",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "residentie:8609215": {
      "source": "residentie",
@@ -8843,26 +8800,25 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Instapklare rijwoning met garage op toplocatie in hartje Si",
-   "type": "HOUSE",
+   "title": "Woning",
+   "type": "woning",
    "bedrooms": 2,
    "livingArea": 129,
    "plotArea": 113,
    "street": "Leiselestraat",
-   "number": "11 B",
+   "number": "11b",
    "postcode": "8200",
    "locality": "Sint-Michiels",
-   "lat": 51.1868355,
-   "lon": 3.2184878,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/0bb369fd-63ca-464e-921c-9e33f2fb36fc/736x736/c50cb8b89ae2dc1fdc87689395b419f2.jpg",
-   "epc": "B",
+   "lat": 51.18686,
+   "lon": 3.21841,
+   "photo": "https://skarabeewebp.cdn.360.zabun.be/filestore/208063088149146066234104125157053190173104100229/medium/fallback",
+   "epc": null,
    "price": 349000,
    "agencies": [
-    "Residentie Vastgoed Brugge",
     "Residentie Vastgoed"
    ],
    "status": "option",
@@ -8873,7 +8829,7 @@
    "id": "immoweb-21720341",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [],
    "ads": {
     "immoweb:21720341": {
@@ -8900,7 +8856,7 @@
      "description": "Nieuwbouw koppelwoning in de Sarkoheemstraat te Jabbeke",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Nieuwbouw koppelwoning in de Sarkoheemstraat te Jabbeke",
@@ -8930,7 +8886,7 @@
    "id": "immoweb-21682287",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -8962,7 +8918,7 @@
      "description": "Te renoveren handelszaak met woonst.",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Te renoveren handelszaak met woonst.",
@@ -8992,7 +8948,7 @@
    "id": "immoweb-21676465",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [],
    "ads": {
     "immoweb:21676465": {
@@ -9019,7 +8975,7 @@
      "description": "Nieuwbouwwoningen met 3 slaapkamers en tuin in Westkerke",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Nieuwbouwwoningen met 3 slaapkamers en tuin in Westkerke",
@@ -9049,7 +9005,7 @@
    "id": "immoweb-21563905",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -9081,7 +9037,7 @@
      "description": "Halfopen gezinswoning met 3 slaapkamers en prachtige tuin...",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Halfopen gezinswoning met 3 slaapkamers en prachtige tuin...",
@@ -9109,7 +9065,7 @@
    "id": "immoweb-21497304",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -9171,7 +9127,7 @@
      "description": "Centraal gelegen woning met garage en tuin.",
      "firstSeen": "2026-11-28T14:20:30.035Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Centraal gelegen woning met garage en tuin.",
@@ -9185,7 +9141,7 @@
    "locality": "Sint-Michiels",
    "lat": 51.1866233,
    "lon": 3.2205877,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/044f6a5c-fc8e-4d74-abfb-408a6faf3ed5/736x736/145e9d78be8801ef467d06b598606d55.jpg",
+   "photo": "https://media-resize.immowebstatic.be/classifieds/f435f739-7f2d-4413-a1e4-c8acd7b53066/736x736/1996cfa6855065d8e2acf6b44c547ad1.jpg",
    "epc": "D",
    "price": 285000,
    "agencies": [
@@ -9198,7 +9154,7 @@
   {
    "id": "immoweb-20609941",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -9287,7 +9243,7 @@
      "description": "Een stukje geschiedenis langs de Waerevaart – Westkerke",
      "firstSeen": "2026-12-14T01:06:38.119Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     },
     "kantoren:f51b673b-9132267": {
      "source": "kantoren",
@@ -9312,23 +9268,23 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-12-14T01:06:38.119Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
-   "title": "Een stukje geschiedenis langs de Waerevaart – Westkerke",
-   "type": "HOUSE",
+   "title": "Woning",
+   "type": "Woning",
    "bedrooms": 3,
    "livingArea": null,
-   "plotArea": 1000,
+   "plotArea": null,
    "street": "Gistelsesteenweg",
    "number": "172",
    "postcode": "8460",
    "locality": "Oudenburg",
-   "lat": 51.1602426,
-   "lon": 3.0011021,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/ba3487a5-5253-424d-a9be-2ed7221f579b/736x736/651681823739df5eba41cecd4cee7509.jpg",
-   "epc": "F",
+   "lat": null,
+   "lon": null,
+   "photo": "https://skarabeemediaweblink.cdn.360.zabun.be/Public/FileStore.ashx?reference=213088017121071212037201176163158241014114011065&noError=true",
+   "epc": null,
    "price": 195000,
    "agencies": [
     "Vastgoed Sinnaeve"
@@ -9341,7 +9297,7 @@
    "id": "immoweb-21043808",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -9373,7 +9329,7 @@
      "description": "Te renoveren vrijstaande woning met prachtig uitzicht in na",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Te renoveren vrijstaande woning met prachtig uitzicht in na",
@@ -9403,7 +9359,7 @@
    "id": "immoweb-20562901",
    "firstSeen": "2026-11-16T14:18:33.316Z",
    "lastSeen": "2026-12-14T01:06:38.119Z",
-   "removedAt": null,
+   "removedAt": "2026-12-14T22:56:09.976Z",
    "priceHistory": [
     {
      "date": "2026-11-16T14:18:33.316Z",
@@ -9435,7 +9391,7 @@
      "description": "Kleinschalige verkaveling OUDENBURG",
      "firstSeen": "2026-11-16T14:18:33.316Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
    "title": "Kleinschalige verkaveling OUDENBURG",
@@ -9462,7 +9418,7 @@
   {
    "id": "zimmo-LSF42",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -9498,7 +9454,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     },
     "immoweb:22008547": {
@@ -9525,11 +9481,11 @@
      "description": "Gezellige woning met diepe tuin en 3 kamers nabij centrum O",
      "firstSeen": "2026-11-21T13:34:28.112Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
-   "title": "Gezellige woning met diepe tuin en 3 kamers nabij centrum O",
-   "type": "HOUSE",
+   "title": "Woning",
+   "type": "woning",
    "bedrooms": 3,
    "livingArea": 138,
    "plotArea": 321,
@@ -9537,13 +9493,12 @@
    "number": "99",
    "postcode": "8460",
    "locality": "Oudenburg",
-   "lat": 51.183841,
-   "lon": 3.0148775,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/2482c941-f2dc-458a-924a-36e0cfdab4d5/736x736/8e8e1cfc141bcd9ff319eeb909dd8fb8.jpg",
-   "epc": "F",
+   "lat": 51.18385,
+   "lon": 3.01485,
+   "photo": "https://skarabeewebp.cdn.360.zabun.be/filestore/174165191023125102087103094247182080133031181037/medium/fallback",
+   "epc": null,
    "price": 229000,
    "agencies": [
-    "Residentie Vastgoed - Oudenburg",
     "Residentie Vastgoed"
    ],
    "status": null,
@@ -9553,7 +9508,7 @@
   {
    "id": "zimmo-LR9C9",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [],
    "ads": {
@@ -9580,7 +9535,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
@@ -9608,7 +9563,7 @@
   {
    "id": "zimmo-LSIX8",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -9626,6 +9581,10 @@
     {
      "date": "2026-12-04T06:52:04.124Z",
      "price": 329000
+    },
+    {
+     "date": "2026-12-14T22:56:09.976Z",
+     "price": 340000
     }
    ],
    "ads": {
@@ -9652,7 +9611,7 @@
      "publicSale": false,
      "description": "Ideaal gelegen woning net buiten de Brugse binnenstad. Ruime woning met een bureau (gelijkvloers), 3 slaapkamers, garage, grote veranda en zonnige tuin met 2 ruime bergingen. Er is een vlotte verbinding met de autosnelweg, fietsafstand van 't station en op wandelafstand van de Brugse binnenstad. De woning is voorzien van dubbel glas, centrale verwarming, geïsoleerd dak, ….. Zeer gegeerde ligging !!! (wg, gvv, gvg, gmo, gvkr). ### Voor meer info of een bezoek, contacteer ons ### of kom langs op ons kantoor te Hoefijzerlaan 1 ('t Zand) Brugge. - inkom met berging onder trap - living (tegels) - i",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     },
     "immoweb:22000364": {
@@ -9705,26 +9664,24 @@
      "description": "Energiezuinige woning ( label-A ) met 3 slaapkamers en grote",
      "firstSeen": "2026-12-04T06:52:04.124Z",
      "lastSeen": "2026-12-14T01:06:38.119Z",
-     "gone": false
+     "gone": true
     }
    },
-   "title": "Energiezuinige woning ( label-A ) met 3 slaapkamers en grote",
-   "type": "HOUSE",
+   "title": "Huis te koop",
+   "type": "huis",
    "bedrooms": 3,
-   "livingArea": 101,
-   "plotArea": 160,
-   "street": "Heidelbergstraat",
-   "number": "59",
+   "livingArea": null,
+   "plotArea": null,
+   "street": null,
+   "number": null,
    "postcode": "8200",
    "locality": "Sint-Andries",
-   "lat": 51.1751588,
-   "lon": 3.2257369,
-   "photo": "https://media-resize.immowebstatic.be/classifieds/a0513626-f363-4927-853c-674571f4ab7d/736x736/040d6fc96b14942a9792a96db61fc367.jpg",
-   "epc": "A",
-   "price": 329000,
-   "agencies": [
-    "Agence Van Den Abeele"
-   ],
+   "lat": null,
+   "lon": null,
+   "photo": "https://api-image.immovlan.be/v1/property/RBX19398/thumbnail-webp/Medium?h=280",
+   "epc": "D",
+   "price": 340000,
+   "agencies": [],
    "status": null,
    "flags": [],
    "seed": true
@@ -9790,7 +9747,7 @@
   {
    "id": "immovlan-RBW28346",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -9822,7 +9779,7 @@
      "publicSale": false,
      "description": "Deze caravan staat op een mooi perceel op het domein \"Klein Strand\" te Jabbeke en heeft een gezellige leefruimte met open keuken, badkamer, 2 slaapkamers, terras, tuin en parkeerplaats. Deze wordt volledig ingericht en gemeubeld verkocht. Ideaal om even te ontspannen. ### Voor meer info of een bezoek, contacteer ons ### of kom langs op ons kantoor te Hoefijzerlaan 1 ('t Zand) Brugge. - living (vinyl) met TV \"Sony\" en mobiele airco \"Domo\" - open ingerichte keuken : dampkap, gaskookplaat, frigo en 2e frigo met diepvries en airfryer - badkamer : lavabo en douche - afzonderlijk toilet - 2 slaapkam",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
@@ -9908,7 +9865,7 @@
   {
    "id": "immovlan-RBV43895",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -9940,7 +9897,7 @@
      "publicSale": false,
      "description": "Deze woning is gelegen in de gezellige dorpskern van Loppem, op wandelafstand van verschillende handelszaken, de dorpsschool, openbaar vervoer en vlakbij belangrijke verbindingswegen. Op de gelijkvloerse verdieping vinden we een aangename leefruimte met eet- en zithoek, een keuken met een achterliggende badkamer. Vanuit de keuken is het terras toegankelijk. Op de eerste verdieping bevinden zich de masterbedroom en een polyvalente ruimte, die dienst kan doen als thuiskantoor of hobbyruimte. Via een vaste trap is de tweede verdieping toegankelijk waar een tweede, ruime slaapkamer gelegen is. Bij",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
@@ -10026,7 +9983,7 @@
   {
    "id": "kantoren-3b7117c5-4412229",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -10058,7 +10015,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
@@ -10086,7 +10043,7 @@
   {
    "id": "kantoren-3b7117c5-4409852",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [
     {
@@ -10118,7 +10075,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
@@ -10146,7 +10103,7 @@
   {
    "id": "kantoren-3b7117c5-4134858",
    "firstSeen": "2026-11-16T14:18:33.316Z",
-   "lastSeen": "2026-12-14T01:06:38.119Z",
+   "lastSeen": "2026-12-14T22:56:09.976Z",
    "removedAt": null,
    "priceHistory": [],
    "ads": {
@@ -10173,7 +10130,7 @@
      "publicSale": false,
      "description": "",
      "firstSeen": "2026-11-16T14:18:33.316Z",
-     "lastSeen": "2026-12-14T01:06:38.119Z",
+     "lastSeen": "2026-12-14T22:56:09.976Z",
      "gone": false
     }
    },
